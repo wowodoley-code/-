@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
+    <title>DiabaAI - ИИ Дневник Диабетика</title>
+    <meta name="description" content="Интеллектуальный дневник диабета с поддержкой ИИ Gemini, клинической базой инсулинов, учетом активного инсулина (IOB), калькулятором ХЕ и Telegram интеграцией." />
+    <meta property="og:title" content="DiabaAI - ИИ Дневник Диабетика" />
+    <meta property="og:description" content="Интеллектуальный дневник диабета с поддержкой ИИ Gemini, клинической базой инсулинов, учетом активного инсулина (IOB), калькулятором ХЕ и Telegram интеграцией." />
+    <meta property="og:image" content="/icons/icon-512.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="DiabaAI" />
+    <meta name="application-name" content="DiabaAI" />
+    <meta name="format-detection" content="telephone=no" />
+    
+    <!-- PWA Manifest & Icons -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/icons/icon.svg" color="#14b8a6" />
+    <script>
+      // Apply saved theme (defaulting to light on first launch) before first paint to prevent dark flash
+      (function() {
+        try {
+          var savedTheme = localStorage.getItem('diabaai_theme');
+          var initialTheme = savedTheme === 'dark' ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(initialTheme);
+          var metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) {
+            metaTheme.setAttribute('content', initialTheme === 'dark' ? '#091117' : '#ffffff');
+          }
+        } catch (e) {}
+      })();
+
+      // Early capture of beforeinstallprompt so it is never missed by React lifecycle
+      window.__deferredPWAInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', function(e) {
+        e.preventDefault();
+        window.__deferredPWAInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent('pwa-prompt-available', { detail: e }));
+      });
+      window.addEventListener('appinstalled', function() {
+        window.__deferredPWAInstallPrompt = null;
+        window.dispatchEvent(new CustomEvent('pwa-installed-event'));
+      });
+    </script>
+    <script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script>
+    <script>
+      (function() {
+
+        try {
+          var currentFetch = typeof window.fetch === 'function' ? window.fetch.bind(window) : undefined;
+          var fetchDesc = Object.getOwnPropertyDescriptor(window, 'fetch') || (typeof Window !== 'undefined' && Window.prototype ? Object.getOwnPropertyDescriptor(Window.prototype, 'fetch') : undefined);
+          if (currentFetch && fetchDesc && typeof fetchDesc.get === 'function' && !fetchDesc.set && fetchDesc.configurable !== false) {
+            Object.defineProperty(window, 'fetch', {
+              configurable: true,
+              enumerable: true,
+              get: function() { return currentFetch; },
+              set: function(fn) { if (typeof fn === 'function') currentFetch = fn; }
+            });
+          }
+        } catch (e) {}
+
+        var isBenignErrorValue = function(val) {
+          if (!val) return false;
+          var checkStr = '';
+          if (typeof val === 'string') {
+            checkStr = val;
+          } else if (typeof val === 'object') {
+            checkStr = (val.message || '') + ' ' + (val.stack || '') + ' ' + (val.name || '') + ' ' + (val.filename || '');
+          } else {
+            return false;
+          }
+          var low = checkStr.toLowerCase();
+          return (
+            low.indexOf('[vite]') !== -1 ||
+            low.indexOf('vite-hmr') !== -1 ||
+            low.indexOf('failed to connect to websocket') !== -1 ||
+            low.indexOf('the network connection was lost') !== -1 ||
+            low.indexOf('signal is aborted') !== -1 ||
+            low.indexOf('aborterror') !== -1 ||
+            low.indexOf('could not reach cloud firestore backend') !== -1 ||
+            low.indexOf('the client is offline') !== -1 ||
+            low.indexOf('please check your firebase configuration') !== -1 ||
+            low.indexOf('resource_exhausted') !== -1 ||
+            low.indexOf('resource-exhausted') !== -1 ||
+            low.indexOf('quota limit exceeded') !== -1 ||
+            low.indexOf('quota exceeded') !== -1 ||
+            low.indexOf('grpcconnection') !== -1 ||
+            low.indexOf('@firebase/firestore') !== -1 ||
+            low.indexOf('cannot set property fetch') !== -1 ||
+            low.indexOf('which has only a getter') !== -1 ||
+            low.indexOf('chrome-extension://') !== -1 ||
+            low.indexOf('moz-extension://') !== -1
+          );
+        };
+
+        try {
+          var originalError = console.error;
+          console.error = function() {
+            for (var i = 0; i < arguments.length; i++) {
+              if (isBenignErrorValue(arguments[i])) return;
+            }
+            return originalError.apply(console, arguments);
+          };
+          var originalWarn = console.warn;
+          console.warn = function() {
+            for (var j = 0; j < arguments.length; j++) {
+              if (isBenignErrorValue(arguments[j])) return;
+            }
+            return originalWarn.apply(console, arguments);
+          };
+        } catch (e) {}
+
+        window.addEventListener('error', function(event) {
+          if (
+            event &&
+            (isBenignErrorValue(event.message || event.error) ||
+              isBenignErrorValue(event.filename))
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            return true;
+          }
+        }, true);
+
+        window.addEventListener('unhandledrejection', function(event) {
+          if (event && isBenignErrorValue(event.reason)) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            return true;
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body class="bg-[#eef2f6] text-slate-900 dark:bg-[#091117] dark:text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-700 dark:selection:text-emerald-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

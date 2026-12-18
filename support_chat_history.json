@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sup-intro-1795786665239",
+    "userId": "wowodoley@gmail.com",
+    "webUserId": "web-mtn8o816-rx8pt5",
+    "pushUserId": "user-wowodoley@gmail.com",
+    "username": "Служба заботы DiabaAI",
+    "userEmail": "support@diaba.ai",
+    "sender": "admin",
+    "text": "Здравствуйте, Тесттт! 👋 Рады познакомиться. Ваше имя успешно сохранено в настройках профиля («Имя пациента»). Чем мы можем вам помочь сегодня?",
+    "timestamp": "2026-11-27T13:37:45.239Z",
+    "isRead": true,
+    "serverSavedAt": 1795787279004,
+    "clientSavedAt": 1795786665239,
+    "expiresAt": "2026-12-27T13:37:45.239Z",
+    "isBroadcast": false
+  },
+  {
+    "id": "sup-1795786674692-6rmz",
+    "userId": "wowodoley@gmail.com",
+    "webUserId": "web-mtn8o816-rx8pt5",
+    "pushUserId": "user-wowodoley@gmail.com",
+    "username": "Тесттт",
+    "userEmail": "wowodoley@gmail.com",
+    "sender": "user",
+    "text": "оооооооо",
+    "timestamp": "2026-11-27T13:37:54.692Z",
+    "isRead": false,
+    "serverSavedAt": 1795787279004,
+    "clientSavedAt": 1795786674692,
+    "expiresAt": "2026-12-27T13:37:54.692Z",
+    "isBroadcast": false
+  }
+]

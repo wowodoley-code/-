@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mod-ban-1790074902689",
+    "userId": "admin-system",
+    "userName": "Модератор DiabaAI",
+    "userRole": "admin",
+    "isModeratorNote": true,
+    "text": "⛔ Пользователь BadActor временно заблокирован (60 мин.). Причина: Тестовый бан.",
+    "timestamp": "2026-09-22T11:01:42.689Z",
+    "isPinned": false
+  },
+  {
+    "id": "mod-unban-1790074908927",
+    "userId": "admin-system",
+    "userName": "Модератор DiabaAI",
+    "userRole": "admin",
+    "isModeratorNote": true,
+    "text": "✅ Блокировка с пользователя BadActor успешно снята модератором.",
+    "timestamp": "2026-09-22T11:01:48.927Z",
+    "isPinned": false
+  },
+  {
+    "id": "msg-1790074912469-f0sqy",
+    "userId": "user-normal-456",
+    "userName": "Анна Смирнова",
+    "userEmail": "",
+    "userRole": "user",
+    "diabetesType": "Участник",
+    "text": "Здравствуйте! Подскажите, пожалуйста, сколько ХЕ в 150г гречки?",
+    "timestamp": "2026-09-22T11:01:52.469Z",
+    "reactions": {},
+    "isPinned": false
+  },
+  {
+    "id": "msg-1790080903649-e3kdb",
+    "userId": "user-test-ai",
+    "userName": "Сергей",
+    "userEmail": "uchinserg@gmail.com",
+    "userRole": "admin",
+    "diabetesType": "1 тип",
+    "text": "@DiabaAI Сколько ХЕ в 100г яблока?",
+    "timestamp": "2026-09-22T12:41:43.649Z",
+    "reactions": {},
+    "isPinned": false
+  },
+  {
+    "id": "msg-1790080939662-qzkrj",
+    "userId": "user-test-ai",
+    "userName": "Сергей",
+    "userEmail": "uchinserg@gmail.com",
+    "userRole": "admin",
+    "diabetesType": "1 тип",
+    "text": "@DiabaAI Сколько ХЕ в 100г яблока?",
+    "timestamp": "2026-09-22T12:42:19.662Z",
+    "reactions": {},
+    "isPinned": false
+  }
+]

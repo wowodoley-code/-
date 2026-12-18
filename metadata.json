@@ -1,0 +1,6 @@
+{
+  "name": "DiabaAI - ИИ Дневник Диабетика",
+  "description": "Интеллектуальный дневник диабета с поддержкой ИИ Gemini, клинической базой инсулинов, учетом активного инсулина (IOB), калькулятором ХЕ и Telegram интеграцией.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

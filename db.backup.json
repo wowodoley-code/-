@@ -1,0 +1,4396 @@
+{
+  "serverPlansStore": [
+    {
+      "id": "free",
+      "name": "Базовый",
+      "price": 0,
+      "period": "бессрочно",
+      "subtitle": "Базовый учет дневника",
+      "badge": "FREE",
+      "features": [
+        "Ведение дневника сахара и инсулина",
+        "Базовый калькулятор Хлебных Единиц (ХЕ)",
+        "Ручной ввод записей приема пищи",
+        "Калькулятор спорта и падения сахара (шкала MET 1.0)",
+        "Контроль калорий",
+        "Просмотр графиков и динамики сахара"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "pro",
+      "name": "PRO Премиум",
+      "price": 290,
+      "period": "/ мес",
+      "subtitle": "Расширенная аналитика и AI",
+      "badge": "Хит продаж",
+      "features": [
+        "Всё из тарифа Базовый",
+        "AI-сканер блюд и распознавание ХЕ по фото",
+        "Запись в дневник рассчитанного болюса (короткий инсулин) и коррекции сахара (ICR/ISF)",
+        "Анализ и прогнозирование HbA1c (гликированного)",
+        "Подключение и интеграция с Telegram-ботом",
+        "Экспорт отчетов в PDF и Excel для врача",
+        "Живой голос (ИИ-ассистент)",
+        "Голосовой дневник (голосовой ввод записей)"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "vip_1m",
+      "name": "1 ₽ → PRO (1 месяц)",
+      "price": 1,
+      "period": "1 ₽ (30 дней)",
+      "subtitle": "Первый месяц за 1 ₽, затем автопродление на PRO за 290 ₽/мес",
+      "badge": "1 МЕСЯЦ ЗА 1 ₽",
+      "rolloverPlan": "pro",
+      "rolloverPrice": 290,
+      "rolloverPeriod": "/ мес",
+      "rolloverText": "⚡ далее 290 ₽/мес (тариф PRO)",
+      "features": [
+        "Все возможности тарифа PRO (включая расчет болюса)",
+        "Безлимитный AI-консультант по диабету 24/7",
+        "Приоритетное распознавание фото блюд и экранов",
+        "Персональные рекомендации по дозам от AI",
+        "Полный доступ на 30 дней без привязки карты",
+        "Живой голос (ИИ-ассистент)",
+        "Голосовой дневник (голосовой ввод записей)"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "vip",
+      "name": "VIP Годовой",
+      "price": 2490,
+      "period": "/ год",
+      "subtitle": "Максимальный безлимит (выгода 990 руб)",
+      "badge": "Выгода -30%",
+      "features": [
+        "Все возможности тарифа PRO (включая расчет болюса)",
+        "Безлимитный AI-консультант по диабету 24/7",
+        "Приоритетное распознавание фото глюкометров",
+        "Персональные рекомендации по дозам от AI",
+        "Приоритетная поддержка в Telegram",
+        "Сохранение полной истории без ограничений",
+        "Живой голос (ИИ-ассистент)",
+        "Голосовой дневник (голосовой ввод записей)"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "vip_lifetime",
+      "name": "VIP Навсегда",
+      "price": 4990,
+      "period": "навсегда",
+      "subtitle": "Пожизненный безлимит без продлений",
+      "badge": "НАВСЕГДА • БЕЗЛИМИТ",
+      "features": [
+        "Все возможности тарифа VIP без ограничений по времени (включая расчет болюса)",
+        "Пожизненный безлимитный доступ ко всем будущим AI-функциям",
+        "Персональный VIP AI-ассистент 24/7 без лимитов запросов",
+        "Приоритетная персональная поддержка разработчиков",
+        "Один платеж — доступ навсегда без подписок и продлений",
+        "Живой голос (ИИ-ассистент)",
+        "Голосовой дневник (голосовой ввод записей)"
+      ],
+      "isActive": true
+    }
+  ],
+  "serverPlansUpdatedAt": "2026-11-28T13:52:53.651Z",
+  "serverSbpStore": {
+    "phoneNumber": "+7 922 261-31-89",
+    "rawPhoneNumber": "+79222613189",
+    "recipientName": "Сергей Александрович Ю",
+    "bankName": "Сбер (СберБанк)",
+    "note": "В назначении платежа укажите ваш ID транзакции",
+    "isEnabled": false,
+    "crypto": {
+      "isEnabled": true,
+      "note": "Переведите точную сумму в выбранной сети и укажите Hash транзакции (TXID) или прикрепите скриншот перевода.",
+      "wallets": {
+        "BTC": {
+          "currency": "BTC",
+          "name": "Bitcoin (BTC)",
+          "network": "Bitcoin (BTC SegWit / Native)",
+          "address": "",
+          "memoOrTag": "",
+          "rateRub": 6900000,
+          "isEnabled": true
+        },
+        "USDT": {
+          "currency": "USDT",
+          "name": "Tether USDT",
+          "network": "TRC-20 (Tron) / TON",
+          "address": "TZGeZNKw5gojcx28ZFTSdxcdBK2cujfMY6",
+          "memoOrTag": "",
+          "rateRub": 96,
+          "isEnabled": true
+        },
+        "TON": {
+          "currency": "TON",
+          "name": "Toncoin (TON)",
+          "network": "The Open Network (TON Mainnet)",
+          "address": "",
+          "memoOrTag": "",
+          "rateRub": 500,
+          "isEnabled": false
+        }
+      }
+    }
+  },
+  "serverCryptoStore": {
+    "isEnabled": true,
+    "note": "Переведите точную сумму в выбранной сети и укажите Hash транзакции (TXID) или прикрепите скриншот перевода.",
+    "wallets": {
+      "BTC": {
+        "currency": "BTC",
+        "name": "Bitcoin (BTC)",
+        "network": "Bitcoin (BTC SegWit / Native)",
+        "address": "",
+        "memoOrTag": "",
+        "rateRub": 6900000,
+        "isEnabled": true
+      },
+      "USDT": {
+        "currency": "USDT",
+        "name": "Tether USDT",
+        "network": "TRC-20 (Tron) / TON",
+        "address": "TZGeZNKw5gojcx28ZFTSdxcdBK2cujfMY6",
+        "memoOrTag": "",
+        "rateRub": 96,
+        "isEnabled": true
+      },
+      "TON": {
+        "currency": "TON",
+        "name": "Toncoin (TON)",
+        "network": "The Open Network (TON Mainnet)",
+        "address": "",
+        "memoOrTag": "",
+        "rateRub": 500,
+        "isEnabled": false
+      }
+    }
+  },
+  "serverYooKassaStore": {
+    "shopId": "1462185",
+    "secretKey": "live_WglpJ5RQyO_Ua8jXYBCYwYj2xHEIIV9x3N4kP5UI-vk",
+    "isEnabled": true,
+    "isTestMode": false,
+    "descriptionPrefix": "Оплата подписки DiabaAI"
+  },
+  "userSubscriptions": {
+    "web-mtn8o816-rx8pt5": {
+      "userId": "web-mtn8o816-rx8pt5",
+      "username": "wowodoley",
+      "firstName": "Пользователь",
+      "plan": "vip_1m",
+      "status": "active",
+      "activatedAt": "2026-09-05T15:33:56.957Z",
+      "expiresAt": "2026-10-05T15:33:56.957Z",
+      "paymentMethod": "manual_set",
+      "hasUsedVipTrial": true,
+      "vipTrialActivatedAt": "2026-09-05T15:33:56.957Z"
+    },
+    "web-mtq7ucq6-axnle9": {
+      "userId": "web-mtq7ucq6-axnle9",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "vip_1m",
+      "status": "active",
+      "activatedAt": "2026-09-06T19:46:56.689Z",
+      "expiresAt": "2026-10-06T19:46:56.689Z",
+      "paymentMethod": "manual_set",
+      "hasUsedVipTrial": true,
+      "vipTrialActivatedAt": "2026-09-06T19:46:56.689Z"
+    },
+    "web-mtn8sw9x-zif1np": {
+      "userId": "web-mtn8sw9x-zif1np",
+      "username": "wowodoley",
+      "firstName": "Пользователь",
+      "plan": "vip",
+      "status": "active",
+      "activatedAt": "2026-09-21T23:33:37.554Z",
+      "expiresAt": "2027-09-21T23:33:37.554Z",
+      "paymentMethod": "manual_set",
+      "hasUsedVipTrial": true
+    },
+    "uchinserg@gmail.com": {
+      "userId": "uchinserg@gmail.com",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "vip",
+      "status": "active",
+      "activatedAt": "2026-09-15T16:30:33.796Z",
+      "expiresAt": "2027-09-15T16:30:33.796Z",
+      "paymentMethod": "Ручная выдача Администратором",
+      "transactionId": "ADMIN-MANUAL-1789489833796"
+    },
+    "wowodoley@gmail.com": {
+      "userId": "wowodoley@gmail.com",
+      "username": "Тест",
+      "firstName": "Пользователь",
+      "plan": "vip",
+      "status": "active",
+      "activatedAt": "2026-09-15T16:30:33.796Z",
+      "expiresAt": "2027-09-15T16:30:33.796Z",
+      "paymentMethod": "Ручная выдача Администратором",
+      "transactionId": "ADMIN-MANUAL-1789489833796",
+      "firstSeenIso": "2026-09-15T16:30:33.796Z",
+      "email": "wowodoley@gmail.com"
+    },
+    "test-user": {
+      "userId": "test-user",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-09-30T11:04:41.786Z",
+      "expiresAt": "2026-09-30T11:04:41.786Z",
+      "paymentMethod": "free",
+      "hasUsedVipTrial": false
+    },
+    "web-test-inst-1": {
+      "userId": "web-test-inst-1",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-06T17:33:17.345Z",
+      "expiresAt": "2126-09-12T17:33:17.345Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "test": {
+      "userId": "test",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-09-30T11:04:51.256Z",
+      "expiresAt": "2126-09-20T11:16:28.693Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mvv1iw4n-r6058z": {
+      "userId": "web-mvv1iw4n-r6058z",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-30T14:01:15.047Z",
+      "installedAt": "2026-10-30T14:01:15.047Z",
+      "firstSeenIso": "2026-10-30T14:01:15.047Z",
+      "expiresAt": "2126-10-07T13:43:20.927Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-muoixd94-ykw4uv": {
+      "userId": "web-muoixd94-ykw4uv",
+      "username": "wowodoley",
+      "firstName": "Пользователь",
+      "plan": "vip",
+      "status": "active",
+      "activatedAt": "2026-09-15T16:30:33.796Z",
+      "firstSeenIso": "2026-09-15T16:30:33.796Z",
+      "expiresAt": "2027-09-15T16:30:33.796Z",
+      "paymentMethod": "Ручная выдача Администратором",
+      "hasUsedVipTrial": true,
+      "transactionId": "ADMIN-MANUAL-1789489833796",
+      "email": "wowodoley@gmail.com"
+    },
+    "Uchinserg@gmail.com": {
+      "userId": "Uchinserg@gmail.com",
+      "username": "uchinserg",
+      "firstName": "Пользователь",
+      "plan": "vip",
+      "status": "active",
+      "activatedAt": "2026-09-15T16:30:33.796Z",
+      "expiresAt": "2027-09-15T16:30:33.796Z",
+      "paymentMethod": "Ручная выдача Администратором",
+      "transactionId": "ADMIN-MANUAL-1789489833796",
+      "firstSeenIso": "2026-07-30T06:22:00.000Z",
+      "installedAt": "2026-07-30T06:22:00.000Z",
+      "email": "uchinserg@gmail.com"
+    },
+    "web-mtn98uzu-jlpgun": {
+      "userId": "web-mtn98uzu-jlpgun",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-07-30T06:22:00.000Z",
+      "installedAt": "2026-07-30T06:22:00.000Z",
+      "firstSeenIso": "2026-07-30T06:22:00.000Z",
+      "expiresAt": "2126-10-07T14:06:55.686Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mucjkgck-26rb7g": {
+      "userId": "web-mucjkgck-26rb7g",
+      "username": "тест",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-16T19:46:03.819Z",
+      "firstSeenIso": "2026-10-16T19:46:03.819Z",
+      "expiresAt": "2126-10-07T14:55:10.057Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mvz3fg58-imrwti": {
+      "userId": "web-mvz3fg58-imrwti",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-02T10:05:38.301Z",
+      "installedAt": "2026-11-02T10:05:38.301Z",
+      "firstSeenIso": "2026-11-02T10:05:38.301Z",
+      "expiresAt": "2126-10-09T10:05:38.670Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mvz41vid-mpz8d1": {
+      "userId": "web-mvz41vid-mpz8d1",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-02T10:23:04.645Z",
+      "installedAt": "2026-11-02T10:23:04.645Z",
+      "firstSeenIso": "2026-11-02T10:23:04.645Z",
+      "expiresAt": "2126-10-09T10:23:04.929Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mvzh2h3n-pltux4": {
+      "userId": "web-mvzh2h3n-pltux4",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-02T16:27:27.635Z",
+      "installedAt": "2026-11-02T16:27:27.635Z",
+      "firstSeenIso": "2026-11-02T16:27:27.635Z",
+      "expiresAt": "2126-10-09T16:27:27.787Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mvjwqdae-xjbiv8": {
+      "userId": "web-mvjwqdae-xjbiv8",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-22T19:01:37.863Z",
+      "installedAt": "2026-10-22T19:01:37.863Z",
+      "firstSeenIso": "2026-10-22T19:01:37.863Z",
+      "expiresAt": "2126-10-10T06:25:50.654Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw133xd6-zbfjlb": {
+      "userId": "web-mw133xd6-zbfjlb",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-03T19:32:13.099Z",
+      "installedAt": "2026-11-03T19:32:13.099Z",
+      "firstSeenIso": "2026-11-03T19:32:13.099Z",
+      "expiresAt": "2126-10-10T19:32:13.391Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw18nldm-942xvm": {
+      "userId": "web-mw18nldm-942xvm",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-03T22:07:28.762Z",
+      "firstSeenIso": "2026-11-03T22:07:28.762Z",
+      "expiresAt": "2126-10-10T22:07:29.111Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw18nler-5sp8rg": {
+      "userId": "web-mw18nler-5sp8rg",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-03T22:07:28.803Z",
+      "firstSeenIso": "2026-11-03T22:07:28.803Z",
+      "expiresAt": "2126-10-10T22:07:29.142Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw1cjxtl-i9mkfj": {
+      "userId": "web-mw1cjxtl-i9mkfj",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-03T23:56:36.730Z",
+      "firstSeenIso": "2026-11-03T23:56:36.730Z",
+      "expiresAt": "2126-10-10T23:56:38.234Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mupk0sq0-x9al3i": {
+      "userId": "web-mupk0sq0-x9al3i",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-04T09:17:21.838Z",
+      "firstSeenIso": "2026-11-04T09:17:21.838Z",
+      "expiresAt": "2126-10-11T09:17:21.838Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw26g5k2-5ys4va": {
+      "userId": "web-mw26g5k2-5ys4va",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-04T13:53:28.610Z",
+      "expiresAt": "2126-10-11T13:53:29.551Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false,
+      "isBlocked": false,
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-04T13:53:28.610Z",
+      "firstSeenIso": "2026-11-04T13:53:28.610Z",
+      "lastSeenIso": "2026-11-04T13:54:59.343Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "actionsCount": 0
+    },
+    "web-mw2f6wbg-324sg5": {
+      "userId": "web-mw2f6wbg-324sg5",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-04T17:58:13.276Z",
+      "expiresAt": "2126-10-11T17:58:15.706Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false,
+      "isBlocked": false,
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-04T17:58:13.276Z",
+      "firstSeenIso": "2026-11-04T17:58:13.276Z",
+      "lastSeenIso": "2026-11-04T18:07:02.582Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "actionsCount": 0
+    },
+    "web-mw4inbf1-61dul7": {
+      "userId": "web-mw4inbf1-61dul7",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-06T05:10:30.541Z",
+      "firstSeenIso": "2026-11-06T05:10:30.541Z",
+      "expiresAt": "2126-10-13T05:10:30.751Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw6yt5ud-5ogpjf": {
+      "userId": "web-mw6yt5ud-5ogpjf",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-07T22:18:29.462Z",
+      "firstSeenIso": "2026-11-07T22:18:29.462Z",
+      "expiresAt": "2126-10-14T22:18:31.098Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw7pztcv-1tsfoa": {
+      "userId": "web-mw7pztcv-1tsfoa",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-08T10:59:29.503Z",
+      "installedAt": "2026-11-08T10:59:29.503Z",
+      "firstSeenIso": "2026-11-08T10:59:29.503Z",
+      "expiresAt": "2126-10-15T10:59:31.360Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw9bldiz-p4kv8l": {
+      "userId": "web-mw9bldiz-p4kv8l",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-09T13:51:53.531Z",
+      "firstSeenIso": "2026-11-09T13:51:53.531Z",
+      "expiresAt": "2126-10-16T13:51:53.882Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw9igtdf-fmbjos": {
+      "userId": "web-mw9igtdf-fmbjos",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-09T17:04:18.100Z",
+      "installedAt": "2026-11-09T17:04:18.100Z",
+      "firstSeenIso": "2026-11-09T17:04:18.100Z",
+      "expiresAt": "2126-10-16T17:04:19.123Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mw9rrifc-al8ka4": {
+      "userId": "web-mw9rrifc-al8ka4",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-09T21:24:33.672Z",
+      "installedAt": "2026-11-09T21:24:33.672Z",
+      "firstSeenIso": "2026-11-09T21:24:33.672Z",
+      "expiresAt": "2126-10-16T21:24:34.533Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mupl4552-lms7gj": {
+      "userId": "web-mupl4552-lms7gj",
+      "username": "Иван",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-01T13:48:22.696Z",
+      "installedAt": "2026-10-01T13:48:22.696Z",
+      "firstSeenIso": "2026-10-01T13:48:22.696Z",
+      "expiresAt": "2126-10-17T06:27:30.507Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwas6g10-q4vg7x": {
+      "userId": "web-mwas6g10-q4vg7x",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-10T14:23:56.580Z",
+      "installedAt": "2026-11-10T14:23:56.580Z",
+      "firstSeenIso": "2026-11-10T14:23:56.580Z",
+      "expiresAt": "2126-10-17T14:23:58.594Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwcj5ai5-w1tlrx": {
+      "userId": "web-mwcj5ai5-w1tlrx",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-11T19:46:38.574Z",
+      "firstSeenIso": "2026-11-11T19:46:38.574Z",
+      "expiresAt": "2126-10-18T19:46:40.331Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwdlhfgc-w6wo6m": {
+      "userId": "web-mwdlhfgc-w6wo6m",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-12T13:39:50.268Z",
+      "installedAt": "2026-11-12T13:39:50.268Z",
+      "firstSeenIso": "2026-11-12T13:39:50.268Z",
+      "expiresAt": "2126-10-19T13:39:50.997Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwf28pfs-8iopgp": {
+      "userId": "web-mwf28pfs-8iopgp",
+      "username": "Анна",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-13T14:16:42.953Z",
+      "installedAt": "2026-11-13T14:16:42.953Z",
+      "firstSeenIso": "2026-11-13T14:16:42.953Z",
+      "expiresAt": "2126-10-20T14:16:43.550Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false,
+      "email": "www.anna78@gmail.com"
+    },
+    "web-mwfxdw11-jz5amg": {
+      "userId": "web-mwfxdw11-jz5amg",
+      "username": "Галина",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-14T04:48:32.870Z",
+      "installedAt": "2026-11-14T04:48:32.870Z",
+      "firstSeenIso": "2026-11-14T04:48:32.870Z",
+      "expiresAt": "2126-10-21T04:48:33.804Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwgd3axq-9h67tk": {
+      "userId": "web-mwgd3axq-9h67tk",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-14T12:08:12.830Z",
+      "installedAt": "2026-11-14T12:08:12.830Z",
+      "firstSeenIso": "2026-11-14T12:08:12.830Z",
+      "expiresAt": "2126-10-21T12:08:13.944Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwgiogj9-01g4dm": {
+      "userId": "web-mwgiogj9-01g4dm",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-14T14:44:37.941Z",
+      "installedAt": "2026-11-14T14:44:37.941Z",
+      "firstSeenIso": "2026-11-14T14:44:37.941Z",
+      "expiresAt": "2126-10-21T14:44:38.698Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwmrsr42-1hfpy1": {
+      "userId": "web-mwmrsr42-1hfpy1",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-18T23:46:31.876Z",
+      "installedAt": "2026-11-18T23:46:31.876Z",
+      "firstSeenIso": "2026-11-18T23:46:31.876Z",
+      "expiresAt": "2126-10-26T02:11:18.815Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwiz58kt-5rdhhz": {
+      "userId": "web-mwiz58kt-5rdhhz",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-16T08:01:06.990Z",
+      "installedAt": "2026-11-16T08:01:06.990Z",
+      "firstSeenIso": "2026-11-16T08:01:06.990Z",
+      "expiresAt": "2126-10-23T08:01:07.809Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwjfdnlh-b38iv0": {
+      "userId": "web-mwjfdnlh-b38iv0",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-16T15:35:33.557Z",
+      "installedAt": "2026-11-16T15:35:33.557Z",
+      "firstSeenIso": "2026-11-16T15:35:33.557Z",
+      "expiresAt": "2126-10-23T15:35:33.820Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwkfi0pw-f6h3sm": {
+      "userId": "web-mwkfi0pw-f6h3sm",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-17T08:26:43.365Z",
+      "firstSeenIso": "2026-11-17T08:26:43.365Z",
+      "expiresAt": "2126-10-24T08:26:46.118Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwkyopij-dwviii": {
+      "userId": "web-mwkyopij-dwviii",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-17T17:23:48.140Z",
+      "installedAt": "2026-11-17T17:23:48.140Z",
+      "firstSeenIso": "2026-11-17T17:23:48.140Z",
+      "expiresAt": "2126-10-24T17:23:49.485Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwn17s9z-gr6oj9": {
+      "userId": "web-mwn17s9z-gr6oj9",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-19T04:10:09.768Z",
+      "installedAt": "2026-11-19T04:10:09.768Z",
+      "firstSeenIso": "2026-11-19T04:10:09.768Z",
+      "expiresAt": "2126-10-26T05:10:39.256Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwndbpzu-i7rtrp": {
+      "userId": "web-mwndbpzu-i7rtrp",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-19T09:49:08.826Z",
+      "installedAt": "2026-11-19T09:49:08.826Z",
+      "firstSeenIso": "2026-11-19T09:49:08.826Z",
+      "expiresAt": "2126-10-26T09:49:09.034Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwni02uf-a0xhhh": {
+      "userId": "web-mwni02uf-a0xhhh",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-19T12:00:03.687Z",
+      "firstSeenIso": "2026-11-19T12:00:03.687Z",
+      "expiresAt": "2126-10-26T12:00:04.054Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwni03cf-h99iyr": {
+      "userId": "web-mwni03cf-h99iyr",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-19T12:00:04.335Z",
+      "firstSeenIso": "2026-11-19T12:00:04.335Z",
+      "expiresAt": "2126-10-26T12:00:04.961Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwnkbw46-g196d1": {
+      "userId": "web-mwnkbw46-g196d1",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-19T13:05:14.071Z",
+      "firstSeenIso": "2026-11-19T13:05:14.071Z",
+      "expiresAt": "2126-10-26T13:05:15.558Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwonp91k-qptu9r": {
+      "userId": "web-mwonp91k-qptu9r",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-20T07:27:22.377Z",
+      "installedAt": "2026-11-20T07:27:22.377Z",
+      "firstSeenIso": "2026-11-20T07:27:22.377Z",
+      "expiresAt": "2126-10-27T07:27:22.591Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwq7wvf0-lnksk5": {
+      "userId": "web-mwq7wvf0-lnksk5",
+      "username": "Владимир",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-21T09:40:56.461Z",
+      "installedAt": "2026-11-21T09:40:56.461Z",
+      "firstSeenIso": "2026-11-21T09:40:56.461Z",
+      "expiresAt": "2126-10-28T09:40:57.637Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwqaizi8-2j1ag8": {
+      "userId": "web-mwqaizi8-2j1ag8",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-21T10:54:07.424Z",
+      "firstSeenIso": "2026-11-21T10:54:07.424Z",
+      "expiresAt": "2126-10-28T10:54:07.981Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwrf99g1-b0gt6k": {
+      "userId": "web-mwrf99g1-b0gt6k",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T05:54:18.002Z",
+      "installedAt": "2026-11-22T05:54:18.002Z",
+      "firstSeenIso": "2026-11-22T05:54:18.002Z",
+      "expiresAt": "2126-10-29T05:54:19.456Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwrk7u0k-wqpkux": {
+      "userId": "web-mwrk7u0k-wqpkux",
+      "username": "Евгений",
+      "firstName": "Пользователь",
+      "email": "kulikov.e.a@gmail.com",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T08:13:09.440Z",
+      "installedAt": "2026-11-22T08:13:09.440Z",
+      "firstSeenIso": "2026-11-22T08:13:09.440Z",
+      "expiresAt": "2126-10-29T08:13:13.744Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwrpqyoo-fvwopb": {
+      "userId": "web-mwrpqyoo-fvwopb",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T10:48:00.025Z",
+      "firstSeenIso": "2026-11-22T10:48:00.025Z",
+      "expiresAt": "2126-10-29T10:48:01.817Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwrqc5uu-ei7pae": {
+      "userId": "web-mwrqc5uu-ei7pae",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T11:04:29.094Z",
+      "installedAt": "2026-11-22T11:04:29.094Z",
+      "firstSeenIso": "2026-11-22T11:04:29.094Z",
+      "expiresAt": "2126-10-29T11:04:29.781Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwrtymoh-uzo1za": {
+      "userId": "web-mwrtymoh-uzo1za",
+      "username": "Анна Симакова",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T12:45:56.178Z",
+      "installedAt": "2026-11-22T12:45:56.178Z",
+      "firstSeenIso": "2026-11-22T12:45:56.178Z",
+      "expiresAt": "2126-10-29T12:45:56.872Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false,
+      "email": "anysimakova83@gmail.com"
+    },
+    "web-mwrxoza5-5bnl4w": {
+      "userId": "web-mwrxoza5-5bnl4w",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T14:30:24.413Z",
+      "installedAt": "2026-11-22T14:30:24.413Z",
+      "firstSeenIso": "2026-11-22T14:30:24.413Z",
+      "expiresAt": "2126-10-29T14:30:25.023Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwsdhh54-nq5ha3": {
+      "userId": "web-mwsdhh54-nq5ha3",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-22T21:52:28.168Z",
+      "firstSeenIso": "2026-11-22T21:52:28.168Z",
+      "expiresAt": "2126-10-29T21:52:28.698Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwth5ux0-za6ezi": {
+      "userId": "web-mwth5ux0-za6ezi",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-23T16:23:10.789Z",
+      "installedAt": "2026-11-23T16:23:10.789Z",
+      "firstSeenIso": "2026-11-23T16:23:10.789Z",
+      "expiresAt": "2126-10-30T16:23:12.215Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwuesbkc-u6dr7e": {
+      "userId": "web-mwuesbkc-u6dr7e",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-24T08:04:26.124Z",
+      "installedAt": "2026-11-24T08:04:26.124Z",
+      "firstSeenIso": "2026-11-24T08:04:26.124Z",
+      "expiresAt": "2126-10-31T08:04:28.185Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwujifor-6viceo": {
+      "userId": "web-mwujifor-6viceo",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-24T10:16:42.988Z",
+      "firstSeenIso": "2026-11-24T10:16:42.988Z",
+      "expiresAt": "2126-10-31T10:16:45.571Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mvfk3e9x-g04i3q": {
+      "userId": "web-mvfk3e9x-g04i3q",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-19T17:56:45.958Z",
+      "firstSeenIso": "2026-10-19T17:56:45.958Z",
+      "expiresAt": "2126-10-31T12:13:35.959Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwv19r83-n6cxbw": {
+      "userId": "web-mwv19r83-n6cxbw",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-24T18:33:51.124Z",
+      "installedAt": "2026-11-24T18:33:51.124Z",
+      "firstSeenIso": "2026-11-24T18:33:51.124Z",
+      "expiresAt": "2126-10-31T18:33:52.224Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwvv44en-mycxn1": {
+      "userId": "web-mwvv44en-mycxn1",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-25T08:29:16.751Z",
+      "installedAt": "2026-11-25T08:29:16.751Z",
+      "firstSeenIso": "2026-11-25T08:29:16.751Z",
+      "expiresAt": "2126-11-01T08:29:17.034Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mww0jbff-l6mx94": {
+      "userId": "web-mww0jbff-l6mx94",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-25T11:01:03.771Z",
+      "installedAt": "2026-11-25T11:01:03.771Z",
+      "firstSeenIso": "2026-11-25T11:01:03.771Z",
+      "expiresAt": "2126-11-01T11:01:04.772Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwwkc9bz-dlg3jc": {
+      "userId": "web-mwwkc9bz-dlg3jc",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-25T20:15:26.784Z",
+      "installedAt": "2026-11-25T20:15:26.784Z",
+      "firstSeenIso": "2026-11-25T20:15:26.784Z",
+      "expiresAt": "2126-11-01T20:15:28.605Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mto56z2n-zfcx59": {
+      "userId": "web-mto56z2n-zfcx59",
+      "username": "h",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-10-28T19:36:21.659Z",
+      "installedAt": "2026-10-28T19:36:21.659Z",
+      "firstSeenIso": "2026-10-28T19:36:21.659Z",
+      "expiresAt": "2126-11-03T13:45:09.946Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwzyrpjw-j1juub": {
+      "userId": "web-mwzyrpjw-j1juub",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-28T05:22:40.796Z",
+      "installedAt": "2026-11-28T05:22:40.796Z",
+      "firstSeenIso": "2026-11-28T05:22:40.796Z",
+      "expiresAt": "2126-11-04T05:22:41.841Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mwzz3i05-r0a107": {
+      "userId": "web-mwzz3i05-r0a107",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-28T05:31:50.886Z",
+      "installedAt": "2026-11-28T05:31:50.886Z",
+      "firstSeenIso": "2026-11-28T05:31:50.886Z",
+      "expiresAt": "2126-11-04T05:31:52.112Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mx0i3hwn-0tzpel": {
+      "userId": "web-mx0i3hwn-0tzpel",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-28T14:23:43.464Z",
+      "firstSeenIso": "2026-11-28T14:23:43.464Z",
+      "expiresAt": "2126-11-04T14:23:44.751Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mx0jrmfm-va8dnv": {
+      "userId": "web-mx0jrmfm-va8dnv",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-28T15:10:28.690Z",
+      "firstSeenIso": "2026-11-28T15:10:28.690Z",
+      "expiresAt": "2126-11-04T15:10:29.039Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mx0jrmp6-6k3mmr": {
+      "userId": "web-mx0jrmp6-6k3mmr",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-28T15:10:29.035Z",
+      "firstSeenIso": "2026-11-28T15:10:29.035Z",
+      "expiresAt": "2126-11-04T15:10:29.508Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mtni172m-09ufir": {
+      "userId": "web-mtni172m-09ufir",
+      "username": "Валера",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-09-22T20:56:44.658Z",
+      "installedAt": "2026-09-22T20:56:44.658Z",
+      "firstSeenIso": "2026-09-22T20:56:44.658Z",
+      "expiresAt": "2126-11-04T18:12:35.143Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    },
+    "web-mx1p1wfv-ab684o": {
+      "userId": "web-mx1p1wfv-ab684o",
+      "username": "Иван",
+      "firstName": "Пользователь",
+      "plan": "vip_1m",
+      "status": "active",
+      "activatedAt": "2026-11-29T10:38:36.381Z",
+      "expiresAt": "2026-12-29T10:38:36.381Z",
+      "paymentMethod": "yookassa",
+      "transactionId": "329e12e5-000f-5001-a000-1ecb993cfc55",
+      "autoRenew": true,
+      "savedPaymentMethodId": "329e12e5-000f-5001-a000-1ecb993cfc55",
+      "cardLast4": "6932",
+      "cardExpiryMonth": "10",
+      "cardExpiryYear": "2028",
+      "cardType": "Mir",
+      "hasUsedVipTrial": true,
+      "vipTrialActivatedAt": "2026-11-29T10:38:36.381Z",
+      "rolloverTargetPlan": "pro",
+      "rolloverPrice": 290,
+      "firstSeenIso": "2026-11-29T10:26:12.476Z",
+      "email": "evbojko@mail.ru"
+    },
+    "web-mx1ps5az-olm6cz": {
+      "userId": "web-mx1ps5az-olm6cz",
+      "username": "",
+      "firstName": "Пользователь",
+      "plan": "free",
+      "status": "active",
+      "activatedAt": "2026-11-29T10:46:37.020Z",
+      "firstSeenIso": "2026-11-29T10:46:37.020Z",
+      "expiresAt": "2126-11-05T10:46:38.209Z",
+      "paymentMethod": "Регистрация в приложении",
+      "hasUsedVipTrial": false
+    }
+  },
+  "usedVipTrialsStore": {
+    "web-mtn8o816-rx8pt5": "2026-09-05T15:33:56.957Z",
+    "tg-web-mtn8o816-rx8pt5": "2026-09-05T15:33:56.957Z",
+    "wowodoley": "2026-09-05T15:33:56.957Z",
+    "web-mtq7ucq6-axnle9": "2026-11-15T22:25:27.328Z",
+    "tg-web-mtq7ucq6-axnle9": "2026-11-15T22:25:27.328Z",
+    "test-user-123": "2026-09-14T11:08:41.485Z",
+    "tg-test-user-123": "2026-09-14T11:08:41.485Z",
+    "tester": "2026-09-14T11:08:41.485Z",
+    "web-mx1p1wfv-ab684o": "2026-11-29T10:38:36.381Z",
+    "tg-web-mx1p1wfv-ab684o": "2026-11-29T10:38:36.381Z"
+  },
+  "serverPaymentRequestsStore": [
+    {
+      "id": "pay-req-1789384120042",
+      "userId": "test-user-123",
+      "username": "tester",
+      "firstName": "Test",
+      "plan": "vip_1m",
+      "planName": "VIP 1 Месяц",
+      "amount": 1,
+      "paymentMethod": "sbp",
+      "transactionId": "SBP-169861",
+      "bank": "Сбер (СберБанк)",
+      "createdAt": "2026-09-14T11:08:40.042Z",
+      "status": "approved",
+      "processedAt": "2026-09-14T11:08:41.485Z"
+    }
+  ],
+  "serverPromoCodesStore": [
+    {
+      "id": "promo-1786120218847-q1snt",
+      "code": "SURAYKIN",
+      "plan": "pro",
+      "planName": "PRO Премиум",
+      "durationDays": 30,
+      "createdAt": "2026-08-07T16:30:18.847Z",
+      "maxUses": 1,
+      "usedCount": 0,
+      "usedBy": [],
+      "isActive": true,
+      "note": "Серайкин"
+    },
+    {
+      "id": "promo-1786120033763-1n0y7",
+      "code": "PRO-QRJ-T8N",
+      "plan": "pro",
+      "planName": "PRO Премиум",
+      "durationDays": 30,
+      "createdAt": "2026-08-07T16:27:13.763Z",
+      "maxUses": 1,
+      "usedCount": 0,
+      "usedBy": [],
+      "isActive": true,
+      "note": "сын"
+    },
+    {
+      "id": "promo-default-pro",
+      "code": "PRO-2026",
+      "plan": "pro",
+      "planName": "PRO Премиум",
+      "durationDays": 30,
+      "createdAt": "2026-09-04T15:13:20.765Z",
+      "maxUses": 9999,
+      "usedCount": 0,
+      "usedBy": [],
+      "isActive": true,
+      "note": "Стандартный промокод PRO"
+    },
+    {
+      "id": "promo-default-vip",
+      "code": "VIP-2026",
+      "plan": "vip",
+      "planName": "VIP Годовой",
+      "durationDays": 365,
+      "createdAt": "2026-09-04T15:13:20.765Z",
+      "maxUses": 9999,
+      "usedCount": 0,
+      "usedBy": [],
+      "isActive": true,
+      "note": "Стандартный промокод VIP"
+    },
+    {
+      "id": "promo-default-vip-forever",
+      "code": "VIP-FOREVER",
+      "plan": "vip_lifetime",
+      "planName": "VIP Навсегда",
+      "durationDays": 36500,
+      "createdAt": "2026-09-04T15:13:20.765Z",
+      "maxUses": 9999,
+      "usedCount": 0,
+      "usedBy": [],
+      "isActive": true,
+      "note": "Пожизненный VIP доступ навсегда"
+    },
+    {
+      "id": "promo-default-diaba",
+      "code": "DIABA",
+      "plan": "vip",
+      "planName": "VIP Годовой",
+      "durationDays": 365,
+      "createdAt": "2026-09-04T15:13:20.765Z",
+      "maxUses": 9999,
+      "usedCount": 0,
+      "usedBy": [],
+      "isActive": true,
+      "note": "Промокод DIABA"
+    }
+  ],
+  "serverSupportMessagesStore": [
+    {
+      "id": "sup-intro-1795786665239",
+      "userId": "wowodoley@gmail.com",
+      "webUserId": "web-mtn8o816-rx8pt5",
+      "pushUserId": "user-wowodoley@gmail.com",
+      "username": "Служба заботы DiabaAI",
+      "userEmail": "support@diaba.ai",
+      "sender": "admin",
+      "text": "Здравствуйте, Тесттт! 👋 Рады познакомиться. Ваше имя успешно сохранено в настройках профиля («Имя пациента»). Чем мы можем вам помочь сегодня?",
+      "timestamp": "2026-11-27T13:37:45.239Z",
+      "isRead": true,
+      "serverSavedAt": 1795787279004,
+      "clientSavedAt": 1795786665239,
+      "expiresAt": "2026-12-27T13:37:45.239Z",
+      "isBroadcast": false
+    },
+    {
+      "id": "sup-1795786674692-6rmz",
+      "userId": "wowodoley@gmail.com",
+      "webUserId": "web-mtn8o816-rx8pt5",
+      "pushUserId": "user-wowodoley@gmail.com",
+      "username": "Тесттт",
+      "userEmail": "wowodoley@gmail.com",
+      "sender": "user",
+      "text": "оооооооо",
+      "timestamp": "2026-11-27T13:37:54.692Z",
+      "isRead": false,
+      "serverSavedAt": 1795787279004,
+      "clientSavedAt": 1795786674692,
+      "expiresAt": "2026-12-27T13:37:54.692Z",
+      "isBroadcast": false
+    }
+  ],
+  "serverSupportDeletedIdsStore": [],
+  "adminChatIds": [],
+  "adminEmails": [
+    "wowodoley@gmail.com",
+    "uchinserg@gmail.com"
+  ],
+  "registeredUsersStore": {
+    "web-mtn8o816-rx8pt5": {
+      "userId": "web-mtn8o816-rx8pt5",
+      "username": "wowodoley",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-05T15:33:56.722Z",
+      "lastSeenIso": "2026-10-31T17:29:39.261Z",
+      "lastSeenTimestamp": 1793467779261,
+      "isInstalled": false,
+      "isStandalone": false,
+      "actionsCount": 3
+    },
+    "web-mtq7ucq6-axnle9": {
+      "userId": "web-mtq7ucq6-axnle9",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-06T19:39:53.545Z",
+      "lastSeenIso": "2026-11-16T00:48:03.844Z",
+      "lastSeenTimestamp": 1794790083844,
+      "isInstalled": true,
+      "installedAt": "2026-09-06T19:39:53.545Z",
+      "installSource": "standalone",
+      "isStandalone": true,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "actionsCount": 0,
+      "email": "wowodoley@gmail.com"
+    },
+    "web-mtn8sw9x-zif1np": {
+      "userId": "web-mtn8sw9x-zif1np",
+      "username": "wowodoley",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-14T11:05:17.637Z",
+      "lastSeenIso": "2026-10-12T16:24:39.773Z",
+      "lastSeenTimestamp": 1791822279773,
+      "isInstalled": false,
+      "isStandalone": false,
+      "actionsCount": 0
+    },
+    "uchinserg@gmail.com": {
+      "userId": "uchinserg@gmail.com",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-15T16:30:33.796Z",
+      "lastSeenIso": "2026-09-15T16:30:33.796Z",
+      "lastSeenTimestamp": 1789489833796,
+      "isInstalled": false,
+      "isStandalone": false,
+      "actionsCount": 0
+    },
+    "wowodoley@gmail.com": {
+      "userId": "wowodoley@gmail.com",
+      "username": "Тест",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-15T16:30:33.796Z",
+      "lastSeenIso": "2026-11-28T15:08:50.357Z",
+      "lastSeenTimestamp": 1795878530357,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "installedAt": "2026-09-15T16:30:33.796Z",
+      "isInstalled": true,
+      "isStandalone": false,
+      "actionsCount": 9,
+      "email": "wowodoley@gmail.com"
+    },
+    "test-user": {
+      "userId": "test-user",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-30T11:04:41.785Z",
+      "lastSeenIso": "2026-09-30T11:04:41.785Z",
+      "lastSeenTimestamp": 1790766281785,
+      "isInstalled": false,
+      "isStandalone": false,
+      "actionsCount": 0
+    },
+    "test": {
+      "userId": "test",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "firstSeenIso": "2026-09-30T11:04:51.256Z",
+      "lastSeenIso": "2026-10-14T11:16:28.693Z",
+      "lastSeenTimestamp": 1791976588693,
+      "isInstalled": false,
+      "isStandalone": false,
+      "actionsCount": 0
+    },
+    "web-test-inst-1": {
+      "userId": "web-test-inst-1",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "pwa",
+      "installedAt": "2026-10-06T17:33:17.345Z",
+      "firstSeenIso": "2026-10-06T17:33:17.345Z",
+      "lastSeenIso": "2026-10-06T17:33:17.345Z",
+      "lastSeenTimestamp": 1791307997345,
+      "actionsCount": 0
+    },
+    "web-mvv1iw4n-r6058z": {
+      "userId": "web-mvv1iw4n-r6058z",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-10-30T14:01:15.047Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-10-30T14:01:15.047Z",
+      "lastSeenIso": "2026-11-29T22:52:58.283Z",
+      "lastSeenTimestamp": 1795992783737,
+      "actionsCount": 0
+    },
+    "web-muoixd94-ykw4uv": {
+      "userId": "web-muoixd94-ykw4uv",
+      "username": "wowodoley",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-09-15T16:30:33.796Z",
+      "lastSeenIso": "2026-11-27T09:13:28.260Z",
+      "lastSeenTimestamp": 1795770808260,
+      "actionsCount": 0,
+      "email": "wowodoley@gmail.com"
+    },
+    "Uchinserg@gmail.com": {
+      "userId": "Uchinserg@gmail.com",
+      "username": "uchinserg",
+      "firstName": "Пользователь",
+      "email": "uchinserg@gmail.com",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-07-30T06:22:00.000Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-07-30T06:22:00.000Z",
+      "lastSeenIso": "2026-11-29T23:02:35.534Z",
+      "lastSeenTimestamp": 1795993355534,
+      "actionsCount": 395
+    },
+    "web-mtn98uzu-jlpgun": {
+      "userId": "web-mtn98uzu-jlpgun",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-07-30T06:22:00.000Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-07-30T06:22:00.000Z",
+      "lastSeenIso": "2026-11-29T22:57:58.175Z",
+      "lastSeenTimestamp": 1795993078175,
+      "actionsCount": 320
+    },
+    "web-mucjkgck-26rb7g": {
+      "userId": "web-mucjkgck-26rb7g",
+      "username": "тест",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-10-16T19:46:03.819Z",
+      "lastSeenIso": "2026-11-13T09:01:36.872Z",
+      "lastSeenTimestamp": 1794560496872,
+      "actionsCount": 0,
+      "isBlocked": false
+    },
+    "web-mvz3fg58-imrwti": {
+      "userId": "web-mvz3fg58-imrwti",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-02T10:05:38.301Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-02T10:05:38.301Z",
+      "lastSeenIso": "2026-11-02T10:05:38.872Z",
+      "lastSeenTimestamp": 1793613938872,
+      "actionsCount": 0
+    },
+    "web-mvz41vid-mpz8d1": {
+      "userId": "web-mvz41vid-mpz8d1",
+      "username": "Михаил",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-02T10:23:04.645Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-02T10:23:04.645Z",
+      "lastSeenIso": "2026-11-02T10:30:33.596Z",
+      "lastSeenTimestamp": 1793615433596,
+      "actionsCount": 0
+    },
+    "web-mvzh2h3n-pltux4": {
+      "userId": "web-mvzh2h3n-pltux4",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-02T16:27:27.635Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-02T16:27:27.635Z",
+      "lastSeenIso": "2026-11-02T16:28:14.750Z",
+      "lastSeenTimestamp": 1793636894750,
+      "actionsCount": 0
+    },
+    "web-mvjwqdae-xjbiv8": {
+      "userId": "web-mvjwqdae-xjbiv8",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-10-22T19:01:37.863Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-10-22T19:01:37.863Z",
+      "lastSeenIso": "2026-11-27T07:42:56.461Z",
+      "lastSeenTimestamp": 1795765376461,
+      "actionsCount": 0
+    },
+    "web-mw133xd6-zbfjlb": {
+      "userId": "web-mw133xd6-zbfjlb",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-03T19:32:13.099Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-03T19:32:13.099Z",
+      "lastSeenIso": "2026-11-03T19:37:33.625Z",
+      "lastSeenTimestamp": 1793734653625,
+      "actionsCount": 0
+    },
+    "web-mw18nldm-942xvm": {
+      "userId": "web-mw18nldm-942xvm",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-03T22:07:28.762Z",
+      "lastSeenIso": "2026-11-03T22:07:29.146Z",
+      "lastSeenTimestamp": 1793743649146,
+      "actionsCount": 0
+    },
+    "web-mw18nler-5sp8rg": {
+      "userId": "web-mw18nler-5sp8rg",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-03T22:07:28.803Z",
+      "lastSeenIso": "2026-11-03T22:07:54.129Z",
+      "lastSeenTimestamp": 1793743674129,
+      "actionsCount": 0
+    },
+    "web-mw1cjxtl-i9mkfj": {
+      "userId": "web-mw1cjxtl-i9mkfj",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-03T23:56:36.730Z",
+      "lastSeenIso": "2026-11-03T23:56:38.248Z",
+      "lastSeenTimestamp": 1793750198248,
+      "actionsCount": 0
+    },
+    "web-mupk0sq0-x9al3i": {
+      "userId": "web-mupk0sq0-x9al3i",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-04T09:17:21.838Z",
+      "lastSeenIso": "2026-11-04T09:17:21.865Z",
+      "lastSeenTimestamp": 1793783841865,
+      "actionsCount": 0
+    },
+    "web-mw26g5k2-5ys4va": {
+      "userId": "web-mw26g5k2-5ys4va",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-04T13:53:28.610Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-04T13:53:28.610Z",
+      "lastSeenIso": "2026-11-04T13:54:59.343Z",
+      "lastSeenTimestamp": 1793800499343,
+      "actionsCount": 0,
+      "isBlocked": false
+    },
+    "web-mw2f6wbg-324sg5": {
+      "userId": "web-mw2f6wbg-324sg5",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-04T17:58:13.276Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-04T17:58:13.276Z",
+      "lastSeenIso": "2026-11-04T18:07:02.582Z",
+      "lastSeenTimestamp": 1793815622582,
+      "actionsCount": 0,
+      "isBlocked": false
+    },
+    "web-mw4inbf1-61dul7": {
+      "userId": "web-mw4inbf1-61dul7",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+      "firstSeenIso": "2026-11-06T03:10:00.000Z",
+      "lastSeenIso": "2026-11-06T06:41:54.600Z",
+      "lastSeenTimestamp": 1793947314600,
+      "actionsCount": 2
+    },
+    "web-mw6yt5ud-5ogpjf": {
+      "userId": "web-mw6yt5ud-5ogpjf",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-07T22:18:29.462Z",
+      "lastSeenIso": "2026-11-07T22:18:31.122Z",
+      "lastSeenTimestamp": 1794089911122,
+      "actionsCount": 0
+    },
+    "web-mw7pztcv-1tsfoa": {
+      "userId": "web-mw7pztcv-1tsfoa",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-08T10:59:29.503Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-08T10:59:29.503Z",
+      "lastSeenIso": "2026-11-08T11:03:15.958Z",
+      "lastSeenTimestamp": 1794135795958,
+      "actionsCount": 3
+    },
+    "web-mw9bldiz-p4kv8l": {
+      "userId": "web-mw9bldiz-p4kv8l",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-09T13:51:53.531Z",
+      "lastSeenIso": "2026-11-09T13:52:18.798Z",
+      "lastSeenTimestamp": 1794232338798,
+      "actionsCount": 0
+    },
+    "web-mw9igtdf-fmbjos": {
+      "userId": "web-mw9igtdf-fmbjos",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-09T17:04:18.100Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-09T17:04:18.100Z",
+      "lastSeenIso": "2026-11-09T17:07:14.111Z",
+      "lastSeenTimestamp": 1794244034111,
+      "actionsCount": 0
+    },
+    "web-mw9rrifc-al8ka4": {
+      "userId": "web-mw9rrifc-al8ka4",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-09T21:24:33.672Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-09T21:24:33.672Z",
+      "lastSeenIso": "2026-11-09T21:27:08.583Z",
+      "lastSeenTimestamp": 1794259628583,
+      "actionsCount": 0
+    },
+    "web-mupl4552-lms7gj": {
+      "userId": "web-mupl4552-lms7gj",
+      "username": "Иван",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "installedAt": "2026-10-01T13:48:22.696Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-10-01T13:48:22.696Z",
+      "lastSeenIso": "2026-11-10T06:27:30.533Z",
+      "lastSeenTimestamp": 1794292050533,
+      "actionsCount": 0
+    },
+    "web-mwas6g10-q4vg7x": {
+      "userId": "web-mwas6g10-q4vg7x",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-10T14:23:56.580Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-10T14:23:56.580Z",
+      "lastSeenIso": "2026-11-23T16:47:14.218Z",
+      "lastSeenTimestamp": 1795452436055,
+      "actionsCount": 8
+    },
+    "web-mwcj5ai5-w1tlrx": {
+      "userId": "web-mwcj5ai5-w1tlrx",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-11T19:46:38.574Z",
+      "lastSeenIso": "2026-11-11T19:46:40.371Z",
+      "lastSeenTimestamp": 1794426400371,
+      "actionsCount": 0
+    },
+    "web-mwdlhfgc-w6wo6m": {
+      "userId": "web-mwdlhfgc-w6wo6m",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-12T13:39:50.268Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-12T13:39:50.268Z",
+      "lastSeenIso": "2026-11-12T13:41:34.113Z",
+      "lastSeenTimestamp": 1794490894113,
+      "actionsCount": 2
+    },
+    "web-mwf28pfs-8iopgp": {
+      "userId": "web-mwf28pfs-8iopgp",
+      "username": "Анна",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-13T14:16:42.953Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-13T14:16:42.953Z",
+      "lastSeenIso": "2026-11-28T14:25:22.191Z",
+      "lastSeenTimestamp": 1795875922191,
+      "actionsCount": 3,
+      "email": "www.anna78@gmail.com"
+    },
+    "web-mwfxdw11-jz5amg": {
+      "userId": "web-mwfxdw11-jz5amg",
+      "username": "Галина",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-14T04:48:32.870Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-14T04:48:32.870Z",
+      "lastSeenIso": "2026-11-14T05:14:47.474Z",
+      "lastSeenTimestamp": 1794633287474,
+      "actionsCount": 5
+    },
+    "web-mwgd3axq-9h67tk": {
+      "userId": "web-mwgd3axq-9h67tk",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-14T12:08:12.830Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-14T12:08:12.830Z",
+      "lastSeenIso": "2026-11-14T12:10:43.797Z",
+      "lastSeenTimestamp": 1794658243797,
+      "actionsCount": 0
+    },
+    "web-mwgiogj9-01g4dm": {
+      "userId": "web-mwgiogj9-01g4dm",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-14T14:44:37.941Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-14T14:44:37.941Z",
+      "lastSeenIso": "2026-11-14T14:46:21.205Z",
+      "lastSeenTimestamp": 1794667581205,
+      "actionsCount": 1
+    },
+    "web-mwmrsr42-1hfpy1": {
+      "userId": "web-mwmrsr42-1hfpy1",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-18T23:46:31.876Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-18T23:46:31.876Z",
+      "lastSeenIso": "2026-11-28T10:16:44.583Z",
+      "lastSeenTimestamp": 1795861004583,
+      "actionsCount": 9
+    },
+    "web-mwiz58kt-5rdhhz": {
+      "userId": "web-mwiz58kt-5rdhhz",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-16T08:01:06.990Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-16T08:01:06.990Z",
+      "lastSeenIso": "2026-11-16T08:22:38.343Z",
+      "lastSeenTimestamp": 1794817358343,
+      "actionsCount": 0
+    },
+    "web-mwjfdnlh-b38iv0": {
+      "userId": "web-mwjfdnlh-b38iv0",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-16T15:35:33.557Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-16T15:35:33.557Z",
+      "lastSeenIso": "2026-11-16T15:35:58.829Z",
+      "lastSeenTimestamp": 1794843358829,
+      "actionsCount": 0
+    },
+    "web-mwkfi0pw-f6h3sm": {
+      "userId": "web-mwkfi0pw-f6h3sm",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-17T08:26:43.365Z",
+      "lastSeenIso": "2026-11-17T08:26:46.148Z",
+      "lastSeenTimestamp": 1794904006148,
+      "actionsCount": 0
+    },
+    "web-mwkyopij-dwviii": {
+      "userId": "web-mwkyopij-dwviii",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-17T17:23:48.140Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-17T17:23:48.140Z",
+      "lastSeenIso": "2026-11-27T06:14:12.130Z",
+      "lastSeenTimestamp": 1795760053217,
+      "actionsCount": 2
+    },
+    "web-mwn17s9z-gr6oj9": {
+      "userId": "web-mwn17s9z-gr6oj9",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-19T04:10:09.768Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-19T04:10:09.768Z",
+      "lastSeenIso": "2026-11-19T05:43:45.619Z",
+      "lastSeenTimestamp": 1795067025619,
+      "actionsCount": 3
+    },
+    "web-mwndbpzu-i7rtrp": {
+      "userId": "web-mwndbpzu-i7rtrp",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-19T09:49:08.826Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-19T09:49:08.826Z",
+      "lastSeenIso": "2026-11-19T09:49:59.078Z",
+      "lastSeenTimestamp": 1795081799078,
+      "actionsCount": 0
+    },
+    "web-mwni02uf-a0xhhh": {
+      "userId": "web-mwni02uf-a0xhhh",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-19T12:00:03.687Z",
+      "lastSeenIso": "2026-11-19T12:00:03.972Z",
+      "lastSeenTimestamp": 1795089607561,
+      "actionsCount": 0
+    },
+    "web-mwni03cf-h99iyr": {
+      "userId": "web-mwni03cf-h99iyr",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-19T12:00:04.335Z",
+      "lastSeenIso": "2026-11-19T12:00:29.955Z",
+      "lastSeenTimestamp": 1795089629955,
+      "actionsCount": 0
+    },
+    "web-mwnkbw46-g196d1": {
+      "userId": "web-mwnkbw46-g196d1",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-19T13:05:14.071Z",
+      "lastSeenIso": "2026-11-19T13:05:15.579Z",
+      "lastSeenTimestamp": 1795093515579,
+      "actionsCount": 0
+    },
+    "web-mwonp91k-qptu9r": {
+      "userId": "web-mwonp91k-qptu9r",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-20T07:27:22.377Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-20T07:27:22.377Z",
+      "lastSeenIso": "2026-11-20T07:30:07.154Z",
+      "lastSeenTimestamp": 1795159807154,
+      "actionsCount": 5
+    },
+    "web-mwq7wvf0-lnksk5": {
+      "userId": "web-mwq7wvf0-lnksk5",
+      "username": "Владимир",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-21T09:40:56.461Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-21T09:40:56.461Z",
+      "lastSeenIso": "2026-11-29T09:00:17.531Z",
+      "lastSeenTimestamp": 1795942817531,
+      "actionsCount": 59
+    },
+    "web-mwqaizi8-2j1ag8": {
+      "userId": "web-mwqaizi8-2j1ag8",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-21T10:54:07.424Z",
+      "lastSeenIso": "2026-11-21T10:54:07.797Z",
+      "lastSeenTimestamp": 1795258448679,
+      "actionsCount": 0
+    },
+    "web-mwrf99g1-b0gt6k": {
+      "userId": "web-mwrf99g1-b0gt6k",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-22T05:54:18.002Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-22T05:54:18.002Z",
+      "lastSeenIso": "2026-11-22T05:54:18.850Z",
+      "lastSeenTimestamp": 1795326860868,
+      "actionsCount": 0
+    },
+    "web-mwrk7u0k-wqpkux": {
+      "userId": "web-mwrk7u0k-wqpkux",
+      "username": "Евгений",
+      "firstName": "Пользователь",
+      "email": "kulikov.e.a@gmail.com",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-22T08:13:09.440Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-22T08:13:09.440Z",
+      "lastSeenIso": "2026-11-22T08:23:23.769Z",
+      "lastSeenTimestamp": 1795335803769,
+      "actionsCount": 0
+    },
+    "web-mwrpqyoo-fvwopb": {
+      "userId": "web-mwrpqyoo-fvwopb",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-22T10:48:00.025Z",
+      "lastSeenIso": "2026-11-22T10:48:01.877Z",
+      "lastSeenTimestamp": 1795344481877,
+      "actionsCount": 0
+    },
+    "web-mwrqc5uu-ei7pae": {
+      "userId": "web-mwrqc5uu-ei7pae",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-22T11:04:29.094Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-22T11:04:29.094Z",
+      "lastSeenIso": "2026-11-22T11:04:29.533Z",
+      "lastSeenTimestamp": 1795345472043,
+      "actionsCount": 0
+    },
+    "web-mwrtymoh-uzo1za": {
+      "userId": "web-mwrtymoh-uzo1za",
+      "username": "Анна Симакова",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-22T12:45:56.178Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-22T12:45:56.178Z",
+      "lastSeenIso": "2026-11-22T13:42:07.380Z",
+      "lastSeenTimestamp": 1795354927380,
+      "actionsCount": 2,
+      "email": "anysimakova83@gmail.com"
+    },
+    "web-mwrxoza5-5bnl4w": {
+      "userId": "web-mwrxoza5-5bnl4w",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-22T14:30:24.413Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-22T14:30:24.413Z",
+      "lastSeenIso": "2026-11-22T14:34:43.716Z",
+      "lastSeenTimestamp": 1795358083716,
+      "actionsCount": 3
+    },
+    "web-mwsdhh54-nq5ha3": {
+      "userId": "web-mwsdhh54-nq5ha3",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; Shap-User/0.1.0",
+      "firstSeenIso": "2026-11-22T21:52:28.168Z",
+      "lastSeenIso": "2026-11-22T21:52:28.758Z",
+      "lastSeenTimestamp": 1795384348758,
+      "actionsCount": 0
+    },
+    "web-mwth5ux0-za6ezi": {
+      "userId": "web-mwth5ux0-za6ezi",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-23T16:23:10.789Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-23T16:23:10.789Z",
+      "lastSeenIso": "2026-11-23T16:25:42.207Z",
+      "lastSeenTimestamp": 1795451142207,
+      "actionsCount": 0
+    },
+    "web-mwuesbkc-u6dr7e": {
+      "userId": "web-mwuesbkc-u6dr7e",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-24T08:04:26.124Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-24T08:04:26.124Z",
+      "lastSeenIso": "2026-11-29T12:14:56.749Z",
+      "lastSeenTimestamp": 1795954496749,
+      "actionsCount": 0
+    },
+    "web-mwujifor-6viceo": {
+      "userId": "web-mwujifor-6viceo",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-24T10:16:42.988Z",
+      "lastSeenIso": "2026-11-24T10:16:45.607Z",
+      "lastSeenTimestamp": 1795515405607,
+      "actionsCount": 0
+    },
+    "web-mvfk3e9x-g04i3q": {
+      "userId": "web-mvfk3e9x-g04i3q",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Linux; arm_64; Android 11; Mi 9 Lite) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.313 YaBrowser/26.11.0.313.00 Mobile Safari/537.36",
+      "firstSeenIso": "2026-10-19T17:56:45.958Z",
+      "lastSeenIso": "2026-11-24T12:15:15.969Z",
+      "lastSeenTimestamp": 1795522515969,
+      "actionsCount": 0
+    },
+    "web-mwv19r83-n6cxbw": {
+      "userId": "web-mwv19r83-n6cxbw",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-24T18:33:51.124Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-24T18:33:51.124Z",
+      "lastSeenIso": "2026-11-24T18:34:17.377Z",
+      "lastSeenTimestamp": 1795545257377,
+      "actionsCount": 0
+    },
+    "web-mwvv44en-mycxn1": {
+      "userId": "web-mwvv44en-mycxn1",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-25T08:29:16.751Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/31.0 Chrome/148.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-25T08:29:16.751Z",
+      "lastSeenIso": "2026-11-25T08:29:43.992Z",
+      "lastSeenTimestamp": 1795595383992,
+      "actionsCount": 0
+    },
+    "web-mww0jbff-l6mx94": {
+      "userId": "web-mww0jbff-l6mx94",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-25T11:01:03.771Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-25T11:01:03.771Z",
+      "lastSeenIso": "2026-11-25T11:01:54.792Z",
+      "lastSeenTimestamp": 1795604514792,
+      "actionsCount": 0
+    },
+    "web-mwwkc9bz-dlg3jc": {
+      "userId": "web-mwwkc9bz-dlg3jc",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-25T20:15:26.784Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-25T20:15:26.784Z",
+      "lastSeenIso": "2026-11-25T20:16:18.869Z",
+      "lastSeenTimestamp": 1795637778869,
+      "actionsCount": 0
+    },
+    "web-mto56z2n-zfcx59": {
+      "userId": "web-mto56z2n-zfcx59",
+      "username": "h",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-10-28T19:36:21.659Z",
+      "deviceInfo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "firstSeenIso": "2026-10-28T19:36:21.659Z",
+      "lastSeenIso": "2026-11-29T19:04:15.841Z",
+      "lastSeenTimestamp": 1795979055841,
+      "actionsCount": 0
+    },
+    "web-mwzyrpjw-j1juub": {
+      "userId": "web-mwzyrpjw-j1juub",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-28T05:22:40.796Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-28T05:22:40.796Z",
+      "lastSeenIso": "2026-11-28T05:23:07.005Z",
+      "lastSeenTimestamp": 1795843387005,
+      "actionsCount": 0
+    },
+    "web-mwzz3i05-r0a107": {
+      "userId": "web-mwzz3i05-r0a107",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-11-28T05:31:50.886Z",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-28T05:31:50.886Z",
+      "lastSeenIso": "2026-11-28T05:31:51.322Z",
+      "lastSeenTimestamp": 1795843913256,
+      "actionsCount": 0
+    },
+    "web-mx0i3hwn-0tzpel": {
+      "userId": "web-mx0i3hwn-0tzpel",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "installSource": "web",
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-28T14:23:43.464Z",
+      "lastSeenIso": "2026-11-28T14:23:44.878Z",
+      "lastSeenTimestamp": 1795875824878,
+      "actionsCount": 0
+    },
+    "web-mx0jrmfm-va8dnv": {
+      "userId": "web-mx0jrmfm-va8dnv",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-28T15:10:28.690Z",
+      "lastSeenIso": "2026-11-28T15:10:28.967Z",
+      "lastSeenTimestamp": 1795878632247,
+      "actionsCount": 0
+    },
+    "web-mx0jrmp6-6k3mmr": {
+      "userId": "web-mx0jrmp6-6k3mmr",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+      "firstSeenIso": "2026-11-28T15:10:29.035Z",
+      "lastSeenIso": "2026-11-28T15:10:54.502Z",
+      "lastSeenTimestamp": 1795878654502,
+      "actionsCount": 0
+    },
+    "web-mtni172m-09ufir": {
+      "userId": "web-mtni172m-09ufir",
+      "username": "Валера",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": true,
+      "isStandalone": true,
+      "installSource": "standalone",
+      "installedAt": "2026-09-22T20:56:44.658Z",
+      "deviceInfo": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "firstSeenIso": "2026-09-22T20:56:44.658Z",
+      "lastSeenIso": "2026-11-29T16:56:13.051Z",
+      "lastSeenTimestamp": 1795971373051,
+      "actionsCount": 0
+    },
+    "web-mx1p1wfv-ab684o": {
+      "userId": "web-mx1p1wfv-ab684o",
+      "username": "Иван",
+      "firstName": "Пользователь",
+      "email": "evbojko@mail.ru",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 12; STG-LX1; HMSCore 6.16.4.362; GMSCore 0.3.18.252432) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.6834.79 HuaweiBrowser/17.0.7.302 Mobile Safari/537.36",
+      "firstSeenIso": "2026-11-29T10:26:12.476Z",
+      "lastSeenIso": "2026-11-29T11:22:09.870Z",
+      "lastSeenTimestamp": 1795951329870,
+      "actionsCount": 5
+    },
+    "web-mx1ps5az-olm6cz": {
+      "userId": "web-mx1ps5az-olm6cz",
+      "username": "",
+      "firstName": "Пользователь",
+      "platform": "web",
+      "isInstalled": false,
+      "isStandalone": false,
+      "deviceInfo": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)",
+      "firstSeenIso": "2026-11-29T10:46:37.020Z",
+      "lastSeenIso": "2026-11-29T10:46:38.329Z",
+      "lastSeenTimestamp": 1795949198329,
+      "actionsCount": 0
+    }
+  },
+  "customInsulinsStore": [],
+  "userInsulinProfilesStore": {
+    "current-user": [
+      {
+        "id": "profile-basal-1790357331165",
+        "userId": "web-mtn8o816-rx8pt5",
+        "role": "basal",
+        "insulinProductId": "toujeo-u300",
+        "tradeName": "Туджео СолоСтар",
+        "category": "ultra_long_acting",
+        "concentration": "U-300",
+        "unitsPerMl": 300,
+        "penStepUnits": 0.5,
+        "preferredDevice": "SoloStar Toujeo (градуирована строго в ЕД Toujeo!)",
+        "preferredSites": [
+          "thigh",
+          "buttock"
+        ],
+        "isActive": true,
+        "createdAt": "2026-09-25T17:28:51.165Z",
+        "updatedAt": "2026-10-04T20:07:27.326Z",
+        "isDemo": false
+      }
+    ]
+  },
+  "insulinDoseRecordsStore": [],
+  "userCloudStorageStore": {
+    "web-mtn8o816-rx8pt5": {
+      "userId": "web-mtn8o816-rx8pt5",
+      "schemaVersion": 4,
+      "createdAt": "2026-09-21T14:53:44.612Z",
+      "updatedAt": "2026-10-18T18:20:53.637Z",
+      "glucoseReadings": [
+        {
+          "timestamp": "2026-10-16T19:54:00.000Z",
+          "value": 12.1,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1792182881943-m49a",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T14:21:00.000Z",
+          "value": 2.3,
+          "mealContext": "before_meal",
+          "source": "manual",
+          "id": "gl-1792169553627-rc3g",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T16:11:00.000Z",
+          "value": 4.2,
+          "mealContext": "before_meal",
+          "source": "manual",
+          "id": "gl-1792169429739-ujcs",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T10:47:26.777Z",
+          "value": 7,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1792147646777-wyka",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T18:28:27.840Z",
+          "value": 4,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1792088907840-k3o9",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T14:04:32.553Z",
+          "value": 3,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1792073072553-rg7q",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T11:56:07.922Z",
+          "value": 2,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1792065367922-vlsu",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T10:19:33.423Z",
+          "value": 2,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1792059573423-tznq",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-05T21:12:16.735Z",
+          "value": 5,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1791234736735-t58s",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-09-30T09:46:33.712Z",
+          "value": 3,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1790761593712-62j6",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-09-29T17:52:05.794Z",
+          "value": 4.5,
+          "mealContext": "before_meal",
+          "source": "manual",
+          "id": "gl-1790704325795-vk7l",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-09-29T16:35:12.147Z",
+          "value": 3,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1790699712147-5vri",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-09-28T19:02:52.300Z",
+          "value": 4.5,
+          "mealContext": "before_meal",
+          "source": "manual",
+          "id": "gl-1790622172300-ztlb",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        }
+      ],
+      "foodLogs": [
+        {
+          "timestamp": "2026-09-28T17:15:00.000Z",
+          "foodName": "Мёд натуральный цветочный (20г)",
+          "name": "Мёд натуральный цветочный (20г)",
+          "dishComposition": "Мёд натуральный цветочный (20г)",
+          "notes": "Мёд натуральный цветочный (20г)",
+          "mealType": "lunch",
+          "items": [
+            {
+              "id": "item-1792183373157-we08g",
+              "name": "Мёд натуральный цветочный (20г)",
+              "weightGrams": 20,
+              "carbs": 16.3,
+              "carbsGrams": 12.2,
+              "xe": 1.4,
+              "breadUnits": 1,
+              "calories": 61,
+              "proteins": 0.1,
+              "fats": 0,
+              "gi": 75,
+              "gl": 12.2,
+              "carbsPer100g": 81.5,
+              "caloriesPer100g": 304,
+              "proteinsPer100g": 0.3,
+              "fatsPer100g": 0,
+              "clinicalNote": "1 десертная ложка или 1 ст. ложка без горки (~15г) = 1.0 ХЕ"
+            }
+          ],
+          "totalCarbs": 16.3,
+          "carbsGrams": 16.3,
+          "totalXE": 1.4,
+          "breadUnits": 1.4,
+          "totalCalories": 61,
+          "calories": 61,
+          "totalProteins": 0.1,
+          "proteinGrams": 0.1,
+          "totalFats": 0,
+          "fatGrams": 0,
+          "calculatedInsulinDose": 1.8,
+          "insulinDose": 1.8,
+          "insulinUnits": 1.8,
+          "insulinBrand": "РинЛиз",
+          "insulinType": "bolus",
+          "basalBackgroundUnits": 15,
+          "basalBackgroundBrand": "Туджео СолоСтар",
+          "id": "fd-1792183407280-uqnh",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T17:15:00.000Z",
+          "foodName": "Мёд натуральный цветочный (20г)",
+          "name": "Мёд натуральный цветочный (20г)",
+          "dishComposition": "Мёд натуральный цветочный (20г)",
+          "notes": "Сбалансированный прием пищи с умеренным ГИ.",
+          "mealType": "lunch",
+          "items": [
+            {
+              "id": "item-1792171680951-9st3f",
+              "name": "Мёд натуральный цветочный (20г)",
+              "weightGrams": 20,
+              "carbs": 16.3,
+              "carbsGrams": 12.2,
+              "xe": 1.4,
+              "breadUnits": 1,
+              "calories": 61,
+              "proteins": 0.1,
+              "fats": 0,
+              "gi": 75,
+              "gl": 12.2,
+              "carbsPer100g": 81.5,
+              "caloriesPer100g": 304,
+              "proteinsPer100g": 0.3,
+              "fatsPer100g": 0,
+              "clinicalNote": "1 десертная ложка или 1 ст. ложка без горки (~15г) = 1.0 ХЕ"
+            }
+          ],
+          "totalCarbs": 16.3,
+          "carbsGrams": 16.3,
+          "totalXE": 1.4,
+          "breadUnits": 1.4,
+          "totalCalories": 61,
+          "calories": 61,
+          "totalProteins": 0.1,
+          "proteinGrams": 0.1,
+          "totalFats": 12,
+          "fatGrams": 12,
+          "calculatedInsulinDose": 2,
+          "insulinDose": 2,
+          "insulinUnits": 2,
+          "insulinBrand": "РинЛиз",
+          "insulinType": "bolus",
+          "basalBackgroundUnits": 15,
+          "basalBackgroundBrand": "Туджео СолоСтар",
+          "aiAnalysis": "Сбалансированный прием пищи с умеренным ГИ.",
+          "id": "fd-1792171689266-s8hn",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T13:31:00.000Z",
+          "mealType": "lunch",
+          "foodName": "Гречка 150г, курица 100г",
+          "name": "Гречка 150г, курица 100г",
+          "dishComposition": "Гречка 150г, курица 100г",
+          "notes": "Гречка 150г, курица 100г",
+          "items": [
+            {
+              "name": "Гречка (150г)",
+              "weightGrams": 150,
+              "carbs": 31.5,
+              "xe": 2.6,
+              "calories": 165,
+              "proteins": 6.3,
+              "fats": 1.6,
+              "gi": 45,
+              "gl": 14.2,
+              "sourceType": "reference",
+              "isEstimated": true
+            },
+            {
+              "name": "Курица (100г)",
+              "weightGrams": 100,
+              "carbs": 0,
+              "xe": 0,
+              "calories": 190,
+              "proteins": 24,
+              "fats": 10.5,
+              "gi": 45,
+              "gl": 0,
+              "sourceType": "reference",
+              "isEstimated": true
+            }
+          ],
+          "totalCarbs": 88,
+          "carbsGrams": 88,
+          "totalXE": 7.3,
+          "breadUnits": 7.3,
+          "totalCalories": 350,
+          "calories": 350,
+          "totalProteins": 20,
+          "totalFats": 10,
+          "id": "fd-1792169598525-m739",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T14:37:00.000Z",
+          "mealType": "lunch",
+          "foodName": "Гречка 150г, курица 100г",
+          "name": "Гречка 150г, курица 100г",
+          "dishComposition": "Гречка 150г, курица 100г",
+          "notes": "Гречка 150г, курица 100г",
+          "items": [
+            {
+              "name": "Гречка (150г)",
+              "weightGrams": 150,
+              "carbs": 31.5,
+              "xe": 2.6,
+              "calories": 165,
+              "proteins": 6.3,
+              "fats": 1.6,
+              "gi": 45,
+              "gl": 14.2,
+              "sourceType": "reference",
+              "isEstimated": true
+            },
+            {
+              "name": "Курица (100г)",
+              "weightGrams": 100,
+              "carbs": 0,
+              "xe": 0,
+              "calories": 190,
+              "proteins": 24,
+              "fats": 10.5,
+              "gi": 45,
+              "gl": 0,
+              "sourceType": "reference",
+              "isEstimated": true
+            }
+          ],
+          "totalCarbs": 24,
+          "carbsGrams": 24,
+          "totalXE": 2,
+          "breadUnits": 2,
+          "totalCalories": 96,
+          "calories": 96,
+          "totalProteins": 20,
+          "totalFats": 10,
+          "id": "fd-1792169512805-xxmi",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T18:28:47.721Z",
+          "foodName": "Хлеб белый пшеничный (100г)",
+          "name": "Хлеб белый пшеничный (100г)",
+          "dishComposition": "Хлеб белый пшеничный (100г)",
+          "notes": "Сбалансированный прием пищи с умеренным ГИ.",
+          "mealType": "lunch",
+          "items": [
+            {
+              "id": "item-1790848629186-wb570",
+              "name": "Хлеб белый пшеничный (100г)",
+              "weightGrams": 100,
+              "carbs": 49,
+              "carbsGrams": 12.3,
+              "xe": 4.1,
+              "breadUnits": 1,
+              "calories": 265,
+              "proteins": 7.8,
+              "fats": 1,
+              "gi": 75,
+              "gl": 36.8,
+              "carbsPer100g": 49,
+              "caloriesPer100g": 265,
+              "proteinsPer100g": 7.8,
+              "fatsPer100g": 1,
+              "clinicalNote": "1 кусок (~25г) = 1.0 ХЕ (12г) / 1.2 ХЕ (10г)"
+            }
+          ],
+          "totalCarbs": 49,
+          "carbsGrams": 49,
+          "totalXE": 4.1,
+          "breadUnits": 4.1,
+          "totalCalories": 265,
+          "calories": 265,
+          "totalProteins": 7.8,
+          "proteinGrams": 7.8,
+          "totalFats": 1,
+          "fatGrams": 1,
+          "calculatedInsulinDose": 6,
+          "insulinDose": 6,
+          "insulinUnits": 6,
+          "insulinBrand": "РинЛиз",
+          "insulinType": "bolus",
+          "basalBackgroundUnits": 15,
+          "basalBackgroundBrand": "Туджео СолоСтар",
+          "aiAnalysis": "Сбалансированный прием пищи с умеренным ГИ.",
+          "id": "fd-1792088927721-58lz",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T14:04:39.352Z",
+          "foodName": "Хлеб белый пшеничный (200г)",
+          "name": "Хлеб белый пшеничный (200г)",
+          "dishComposition": "Хлеб белый пшеничный (200г)",
+          "notes": "Сбалансированный прием пищи с умеренным ГИ.",
+          "mealType": "lunch",
+          "items": [
+            {
+              "id": "item-1790848629186-wb570",
+              "name": "Хлеб белый пшеничный (200г)",
+              "weightGrams": 200,
+              "carbs": 98,
+              "carbsGrams": 12.3,
+              "xe": 8.2,
+              "breadUnits": 1,
+              "calories": 530,
+              "proteins": 15.6,
+              "fats": 2,
+              "gi": 75,
+              "gl": 73.5,
+              "carbsPer100g": 49,
+              "caloriesPer100g": 265,
+              "proteinsPer100g": 7.8,
+              "fatsPer100g": 1,
+              "clinicalNote": "1 кусок (~25г) = 1.0 ХЕ (12г) / 1.2 ХЕ (10г)"
+            }
+          ],
+          "totalCarbs": 98,
+          "carbsGrams": 98,
+          "totalXE": 8.2,
+          "breadUnits": 8.2,
+          "totalCalories": 530,
+          "calories": 530,
+          "totalProteins": 15.6,
+          "proteinGrams": 15.6,
+          "totalFats": 2,
+          "fatGrams": 2,
+          "calculatedInsulinDose": 10,
+          "insulinDose": 10,
+          "insulinUnits": 10,
+          "insulinBrand": "РинЛиз",
+          "insulinType": "bolus",
+          "basalBackgroundUnits": 15,
+          "basalBackgroundBrand": "Туджео СолоСтар",
+          "aiAnalysis": "Сбалансированный прием пищи с умеренным ГИ.",
+          "id": "fd-1792073079352-y8tm",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-14T14:12:11.917Z",
+          "foodName": "Хлеб белый пшеничный (25г)",
+          "name": "Хлеб белый пшеничный (25г)",
+          "dishComposition": "Хлеб белый пшеничный (25г)",
+          "notes": "Сбалансированный прием пищи с умеренным ГИ.",
+          "mealType": "lunch",
+          "items": [
+            {
+              "id": "item-1790848629186-wb570",
+              "name": "Хлеб белый пшеничный (25г)",
+              "weightGrams": 25,
+              "carbs": 12.3,
+              "carbsGrams": 12.3,
+              "xe": 1,
+              "breadUnits": 1,
+              "calories": 66,
+              "proteins": 1.9,
+              "fats": 0.3,
+              "gi": 75,
+              "gl": 9.2,
+              "carbsPer100g": 49,
+              "caloriesPer100g": 265,
+              "proteinsPer100g": 7.8,
+              "fatsPer100g": 1,
+              "clinicalNote": "1 кусок (~25г) = 1.0 ХЕ (12г) / 1.2 ХЕ (10г)"
+            }
+          ],
+          "totalCarbs": 12.3,
+          "carbsGrams": 12.3,
+          "totalXE": 1,
+          "breadUnits": 1,
+          "totalCalories": 66,
+          "calories": 66,
+          "totalProteins": 1.9,
+          "proteinGrams": 1.9,
+          "totalFats": 0.3,
+          "fatGrams": 0.3,
+          "calculatedInsulinDose": 1.3,
+          "insulinDose": 1.3,
+          "insulinUnits": 1.3,
+          "insulinBrand": "РинЛиз",
+          "insulinType": "bolus",
+          "basalBackgroundUnits": 15,
+          "basalBackgroundBrand": "Туджео СолоСтар",
+          "aiAnalysis": "Сбалансированный прием пищи с умеренным ГИ.",
+          "id": "fd-1791987131917-kyub",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        }
+      ],
+      "insulinLogs": [
+        {
+          "timestamp": "2026-10-16T20:12:00.000Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 3,
+          "notes": "Расчет болюса: СК 12 → цель 6.0 ммоль/л, IOB -0.1 ед., фон 15 ед. (Туджео СолоСтар)",
+          "id": "in-1792183236536-4k79",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T13:31:00.000Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "insulinName": "РинЛиз",
+          "units": 8,
+          "concentration": "U-100",
+          "volumeMl": 0.08,
+          "injectionSite": "Живот (околопупочная зона)",
+          "inn": "Инсулин лизпро",
+          "id": "in-1792169883245-mo59",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T10:31:00.000Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "insulinName": "РинЛиз",
+          "units": 8,
+          "concentration": "U-100",
+          "volumeMl": 0.08,
+          "injectionSite": "Живот (околопупочная зона)",
+          "inn": "Инсулин лизпро",
+          "id": "in-1792169575540-ebfh",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-16T10:48:46.027Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 7,
+          "notes": "Расчет болюса: 4.1 ХЕ (УК 1.34 по фону Туджео СолоСтар), СК 7 → цель 4.0 ммоль/л, фон 15 ед. (Туджео СолоСтар)",
+          "id": "in-1792147726027-ua1i",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T18:28:47.721Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 6,
+          "notes": "Болюс к приему пищи (4.1 ХЕ, УК 1.34 по фону Туджео СолоСтар, СК 4)",
+          "id": "in-1792088927721-2x8o",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T14:04:39.352Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 10,
+          "notes": "Болюс к приему пищи (8.2 ХЕ, УК 1.34 по фону Туджео СолоСтар, СК 3)",
+          "id": "in-1792073079352-8rge",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-15T10:59:32.603Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 5,
+          "notes": "Расчет болюса: 4.1 ХЕ (УК 1.34 по фону Туджео СолоСтар), СК 2 → цель 4.0 ммоль/л, фон 15 ед. (Туджео СолоСтар)",
+          "id": "in-1792061972603-7g03",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-14T14:12:11.917Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 1.3,
+          "notes": "Болюс к приему пищи (1 ХЕ, УК 1.34 по фону Туджео СолоСтар)",
+          "id": "in-1791987131917-sb7a",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-01T17:14:52.962Z",
+          "type": "bolus",
+          "brand": "Актрапид (Регуляр)",
+          "units": 4,
+          "notes": "Расчет болюса: 1 ХЕ (УК 1.34 по фону Туджео СолоСтар), IOB -1 ед., фон 15 ед. (Туджео СолоСтар)",
+          "id": "in-1790874892962-7u1b",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-10-01T15:49:27.962Z",
+          "type": "bolus",
+          "brand": "РинЛиз",
+          "units": 1.3,
+          "notes": "Расчет болюса: 1 ХЕ (УК 1.34 по фону Туджео СолоСтар), фон 15 ед. (Туджео СолоСтар)",
+          "id": "in-1790869767962-ny3f",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-09-29T16:34:43.268Z",
+          "type": "basal",
+          "brand": "Туджео СолоСтар",
+          "units": 30,
+          "notes": "Базальный фон (введено в калькуляторе ХЕ)",
+          "id": "in-1790699683268-7kcv",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        }
+      ],
+      "weightRecords": [
+        {
+          "id": "w_1789044242462",
+          "weightKg": 73,
+          "date": "2026-09-10",
+          "timestamp": "2026-09-10T12:44:02.462Z",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        }
+      ],
+      "mealRecords": [
+        {
+          "id": "meal_1789044084237",
+          "date": "2026-09-10",
+          "mealType": "breakfast",
+          "items": [
+            {
+              "id": "item_1789044083285_pqec",
+              "name": "Батон нарезной",
+              "weightGrams": 25,
+              "calories": 66,
+              "carbs": 12.8,
+              "protein": 1.9,
+              "fat": 0.7,
+              "isEstimated": false
+            }
+          ],
+          "totalCalories": 66,
+          "totalProtein": 1.9,
+          "totalFat": 0.7,
+          "totalCarbs": 12.8,
+          "totalFiber": 0,
+          "timestamp": "2026-09-10T15:37:00",
+          "userId": "web-mtn8o816-rx8pt5",
+          "isDemo": false
+        }
+      ],
+      "waterRecords": [],
+      "sportActivities": [],
+      "calorieGoal": {
+        "targetCalories": 1942,
+        "targetProteinGrams": 118,
+        "targetFatGrams": 60,
+        "targetCarbsGrams": 232,
+        "targetFiberGrams": 27,
+        "targetXE": 19.3,
+        "targetWaterMl": 2587,
+        "goalType": "lose",
+        "activityLevel": "light",
+        "bmr": 1722,
+        "tdee": 2368,
+        "startWeightKg": 73,
+        "currentWeightKg": 73,
+        "targetWeightKg": 74,
+        "customTarget": false,
+        "updatedAt": "2026-10-18T18:20:53.636Z"
+      },
+      "customFoods": [],
+      "userRecipes": [],
+      "userInsulinProfiles": [
+        {
+          "id": "profile-basal-1790357331165",
+          "userId": "web-mtn8o816-rx8pt5",
+          "role": "basal",
+          "insulinProductId": "toujeo-u300",
+          "tradeName": "Туджео СолоСтар",
+          "category": "ultra_long_acting",
+          "concentration": "U-300",
+          "unitsPerMl": 300,
+          "penStepUnits": 0.5,
+          "preferredDevice": "SoloStar Toujeo (градуирована строго в ЕД Toujeo!)",
+          "preferredSites": [
+            "thigh",
+            "buttock"
+          ],
+          "isActive": true,
+          "createdAt": "2026-09-25T17:28:51.165Z",
+          "updatedAt": "2026-10-04T20:05:27.251Z",
+          "isDemo": false
+        },
+        {
+          "id": "profile-bolus-1790357341205",
+          "userId": "web-mtn8o816-rx8pt5",
+          "role": "bolus",
+          "insulinProductId": "rinlis-u100",
+          "tradeName": "РинЛиз",
+          "category": "rapid_acting",
+          "concentration": "U-100",
+          "unitsPerMl": 100,
+          "penStepUnits": 1,
+          "preferredDevice": "РинсаПен II",
+          "preferredSites": [
+            "abdomen",
+            "arm"
+          ],
+          "isActive": true,
+          "createdAt": "2026-09-25T17:29:01.205Z",
+          "updatedAt": "2026-09-25T17:29:01.205Z",
+          "isDemo": false
+        }
+      ],
+      "insulinDoses": [],
+      "labRecords": [],
+      "progressHistory": [],
+      "xeStandard": 12,
+      "profile": {
+        "name": "Тест",
+        "diabetesType": "type1",
+        "targetRange": {
+          "min": 4,
+          "max": 10
+        },
+        "hypoThreshold": 3.9,
+        "hyperThreshold": 10,
+        "height": 1,
+        "weight": 171,
+        "age": 4,
+        "gender": "male",
+        "carbohydrateRatio": 1.8,
+        "insulinSensitivity": 2,
+        "targetGlucose": 6,
+        "glucoseCorrectionTarget": 6,
+        "freshGlucoseMaxAgeMinutes": 90,
+        "bolusInsulinName": "РинЛиз",
+        "basalInsulinName": "Туджео СолоСтар",
+        "reminderSettings": {
+          "checkGlucoseEnabled": true,
+          "checkGlucoseTimes": [
+            "08:00",
+            "13:00",
+            "19:00",
+            "22:30"
+          ],
+          "waterReminder": true,
+          "walkReminder": true
+        },
+        "email": "wowodoley@gmail.com",
+        "dailyBasalUnits": 15,
+        "id": "user_os16vce_mubyfnwd"
+      },
+      "settings": {
+        "userId": "web-mtn8o816-rx8pt5",
+        "version": 4,
+        "updatedAt": "2026-10-18T18:20:53.637Z",
+        "checkGlucoseEnabled": true,
+        "checkGlucoseTimes": [
+          "08:00",
+          "13:00",
+          "19:00",
+          "22:00"
+        ],
+        "waterReminder": false,
+        "walkReminder": false,
+        "notificationsEnabled": true,
+        "glucoseUnit": "mmol",
+        "xeStandard": 12,
+        "theme": "light",
+        "language": "ru",
+        "pinnedTabIds": [
+          "diary",
+          "food",
+          "insulin",
+          "analytics"
+        ],
+        "targetGlucose": 5.5,
+        "glucoseCorrectionTarget": 4,
+        "targetRangeMin": 4,
+        "targetRangeMax": 7.8,
+        "hypoThreshold": 3.9,
+        "hyperThreshold": 10,
+        "carbohydrateRatio": 1.2,
+        "insulinSensitivity": 2.5,
+        "freshGlucoseMaxAgeMinutes": 30,
+        "bolusInsulinName": "",
+        "basalInsulinName": ""
+      },
+      "backups": [],
+      "auditLog": []
+    },
+    "web-mtn8sw9x-zif1np": {
+      "userId": "web-mtn8sw9x-zif1np",
+      "schemaVersion": 4,
+      "createdAt": "2026-09-21T23:33:38.664Z",
+      "updatedAt": "2026-10-05T10:33:49.184Z",
+      "glucoseReadings": [
+        {
+          "timestamp": "2026-09-04T10:32:32.530Z",
+          "value": 4.5,
+          "mealContext": "before_meal",
+          "source": "manual",
+          "id": "gl-1788517952530",
+          "userId": "web-mtn8sw9x-zif1np",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-08-02T16:18:25.229Z",
+          "value": 5,
+          "mealContext": "before_meal",
+          "notes": "Свежий замер в калькуляторе ХЕ",
+          "id": "gl-1785687505229",
+          "userId": "web-mtn8sw9x-zif1np",
+          "isDemo": false
+        }
+      ],
+      "foodLogs": [],
+      "insulinLogs": [
+        {
+          "timestamp": "2026-08-10T17:18:09.261Z",
+          "type": "bolus",
+          "brand": "НовоРапид",
+          "units": 11,
+          "id": "in-1786382289261",
+          "userId": "web-mtn8sw9x-zif1np",
+          "isDemo": false
+        },
+        {
+          "timestamp": "2026-08-02T16:19:42.700Z",
+          "type": "basal",
+          "brand": "Лантус",
+          "units": 14,
+          "id": "in-1785687582701",
+          "userId": "web-mtn8sw9x-zif1np",
+          "isDemo": false
+        }
+      ],
+      "weightRecords": [
+        {
+          "id": "w_1788961293974",
+          "weightKg": 73,
+          "date": "2026-09-09",
+          "timestamp": "2026-09-09T13:41:33.974Z",
+          "userId": "web-mtn8sw9x-zif1np",
+          "isDemo": false
+        }
+      ],
+      "mealRecords": [
+        {
+          "id": "meal_1789040702982",
+          "date": "2026-09-10",
+          "mealType": "breakfast",
+          "items": [
+            {
+              "id": "item_1789040641879_8yvs",
+              "name": "Хлеб белый пшеничный",
+              "weightGrams": 25,
+              "calories": 66,
+              "carbs": 12.3,
+              "protein": 1.9,
+              "fat": 0.3,
+              "xe": 1,
+              "isEstimated": false
+            }
+          ],
+          "totalCalories": 66,
+          "totalProtein": 1.9,
+          "totalFat": 0.3,
+          "totalCarbs": 12.3,
+          "totalFiber": 0,
+          "totalXE": 1,
+          "timestamp": "2026-09-10T12:59:00",
+          "userId": "web-mtn8sw9x-zif1np",
+          "isDemo": false
+        }
+      ],
+      "waterRecords": [],
+      "sportActivities": [],
+      "calorieGoal": null,
+      "customFoods": [],
+      "userRecipes": [],
+      "userInsulinProfiles": [
+        {
+          "id": "default-user-bolus",
+          "userId": "web-mtn8sw9x-zif1np",
+          "role": "bolus",
+          "insulinProductId": "novorapid-u100",
+          "tradeName": "НовоРапид",
+          "category": "rapid_acting",
+          "concentration": "U-100",
+          "unitsPerMl": 100,
+          "penStepUnits": 1,
+          "preferredDevice": "FlexPen",
+          "preferredSites": [
+            "abdomen",
+            "arm"
+          ],
+          "isActive": true,
+          "createdAt": "2026-09-21T20:36:17.671Z",
+          "updatedAt": "2026-09-21T20:36:17.671Z",
+          "isDemo": false
+        },
+        {
+          "id": "default-user-basal",
+          "userId": "web-mtn8sw9x-zif1np",
+          "role": "basal",
+          "insulinProductId": "lantus-u100",
+          "tradeName": "Лантус",
+          "category": "long_acting",
+          "concentration": "U-100",
+          "unitsPerMl": 100,
+          "penStepUnits": 1,
+          "preferredDevice": "SoloStar",
+          "preferredSites": [
+            "thigh",
+            "buttock"
+          ],
+          "isActive": true,
+          "createdAt": "2026-09-21T20:36:17.671Z",
+          "updatedAt": "2026-09-21T20:36:17.671Z",
+          "isDemo": false
+        }
+      ],
+      "insulinDoses": [],
+      "labRecords": [],
+      "progressHistory": [],
+      "xeStandard": 12,
+      "profile": {
+        "name": "",
+        "diabetesType": "type1",
+        "targetRange": {
+          "min": 4,
+          "max": 7.8
+        },
+        "hypoThreshold": 3.9,
+        "hyperThreshold": 10,
+        "height": 178,
+        "weight": 74,
+        "age": 32,
+        "gender": "male",
+        "carbohydrateRatio": 1.2,
+        "insulinSensitivity": 2.5,
+        "targetGlucose": 4,
+        "glucoseCorrectionTarget": 4,
+        "freshGlucoseMaxAgeMinutes": 30,
+        "bolusInsulinName": "НовоРапид",
+        "basalInsulinName": "Лантус",
+        "reminderSettings": {
+          "checkGlucoseEnabled": true,
+          "checkGlucoseTimes": [
+            "08:00",
+            "13:00",
+            "19:00",
+            "22:30"
+          ],
+          "waterReminder": true,
+          "walkReminder": true
+        },
+        "email": "wowodoley@gmail.com",
+        "id": "user_mcuxlov_mup74dzd"
+      },
+      "settings": {
+        "userId": "web-mtn8sw9x-zif1np",
+        "version": 4,
+        "updatedAt": "2026-10-05T10:33:49.184Z",
+        "checkGlucoseEnabled": true,
+        "checkGlucoseTimes": [
+          "08:00",
+          "13:00",
+          "19:00",
+          "22:00"
+        ],
+        "waterReminder": false,
+        "walkReminder": false,
+        "notificationsEnabled": true,
+        "glucoseUnit": "mmol",
+        "xeStandard": 12,
+        "theme": "light",
+        "language": "ru",
+        "pinnedTabIds": [
+          "diary",
+          "food",
+          "insulin",
+          "analytics"
+        ],
+        "targetGlucose": 5.5,
+        "glucoseCorrectionTarget": 4,
+        "targetRangeMin": 4,
+        "targetRangeMax": 7.8,
+        "hypoThreshold": 3.9,
+        "hyperThreshold": 10,
+        "carbohydrateRatio": 1.2,
+        "insulinSensitivity": 2.5,
+        "freshGlucoseMaxAgeMinutes": 30,
+        "bolusInsulinName": "",
+        "basalInsulinName": ""
+      },
+      "backups": [],
+      "auditLog": []
+    },
+    "test": {
+      "userId": "test",
+      "schemaVersion": 4,
+      "createdAt": "2026-09-30T11:04:51.260Z",
+      "updatedAt": "2026-09-30T11:04:51.260Z",
+      "glucoseReadings": [],
+      "foodLogs": [],
+      "insulinLogs": [],
+      "weightRecords": [],
+      "mealRecords": [],
+      "waterRecords": [],
+      "sportActivities": [],
+      "calorieGoal": null,
+      "customFoods": [],
+      "userRecipes": [],
+      "userInsulinProfiles": [],
+      "insulinDoses": [],
+      "labRecords": [],
+      "progressHistory": [],
+      "xeStandard": 12,
+      "profile": null,
+      "settings": null,
+      "backups": [],
+      "auditLog": []
+    }
+  },
+  "serverCommunityChatStore": [
+    {
+      "id": "mod-ban-1790074902689",
+      "userId": "admin-system",
+      "userName": "Модератор DiabaAI",
+      "userRole": "admin",
+      "isModeratorNote": true,
+      "text": "⛔ Пользователь BadActor временно заблокирован (60 мин.). Причина: Тестовый бан.",
+      "timestamp": "2026-09-22T11:01:42.689Z",
+      "isPinned": false
+    },
+    {
+      "id": "mod-unban-1790074908927",
+      "userId": "admin-system",
+      "userName": "Модератор DiabaAI",
+      "userRole": "admin",
+      "isModeratorNote": true,
+      "text": "✅ Блокировка с пользователя BadActor успешно снята модератором.",
+      "timestamp": "2026-09-22T11:01:48.927Z",
+      "isPinned": false
+    },
+    {
+      "id": "msg-1790074912469-f0sqy",
+      "userId": "user-normal-456",
+      "userName": "Анна Смирнова",
+      "userEmail": "",
+      "userRole": "user",
+      "diabetesType": "Участник",
+      "text": "Здравствуйте! Подскажите, пожалуйста, сколько ХЕ в 150г гречки?",
+      "timestamp": "2026-09-22T11:01:52.469Z",
+      "reactions": {},
+      "isPinned": false
+    },
+    {
+      "id": "msg-1790080903649-e3kdb",
+      "userId": "user-test-ai",
+      "userName": "Сергей",
+      "userEmail": "uchinserg@gmail.com",
+      "userRole": "admin",
+      "diabetesType": "1 тип",
+      "text": "@DiabaAI Сколько ХЕ в 100г яблока?",
+      "timestamp": "2026-09-22T12:41:43.649Z",
+      "reactions": {},
+      "isPinned": false
+    },
+    {
+      "id": "msg-1790080939662-qzkrj",
+      "userId": "user-test-ai",
+      "userName": "Сергей",
+      "userEmail": "uchinserg@gmail.com",
+      "userRole": "admin",
+      "diabetesType": "1 тип",
+      "text": "@DiabaAI Сколько ХЕ в 100г яблока?",
+      "timestamp": "2026-09-22T12:42:19.662Z",
+      "reactions": {},
+      "isPinned": false
+    }
+  ],
+  "serverChatDeletedIdsStore": [
+    "msg-1790031941175-2buhn",
+    "msg-1790034108352-tq1oq",
+    "msg-1790423224871-p1mig",
+    "announcement-welcome-2026"
+  ],
+  "serverChatSettings": {
+    "isLocked": false,
+    "slowModeSeconds": 0,
+    "rulesText": "Правила сообщества DiabaAI: 1. Взаимное уважение и поддержка. 2. Опыт каждого уникален — обязательно консультируйтесь с врачом. 3. Спам, реклама и оскорбления запрещены.",
+    "aiAssistantEnabled": true,
+    "aiAutoRespond": true,
+    "aiModeratorEnabled": true,
+    "autoBlockSevere": true,
+    "autoDeescalateTension": true,
+    "moderationSensitivity": "medium",
+    "adminNotificationPolicy": "all_messages",
+    "allowWebPushBroadcast": true,
+    "adminBroadcastOverride": true,
+    "clickableLinksEnabled": true
+  },
+  "serverUserChatSettingsStore": {
+    "user_os16vce_mubyfnwd": {
+      "enabled": true,
+      "sound": true,
+      "vibration": true,
+      "systemPush": true,
+      "notifyOnlyWhenInactive": false,
+      "lockScreenAlerts": true,
+      "messagePreview": true,
+      "loudSoundTone": false,
+      "receiveUserMessages": true,
+      "receiveAdminMessages": true,
+      "onlyMentionsOrReplies": false
+    },
+    "wowodoley@gmail.com": {
+      "enabled": true,
+      "sound": true,
+      "vibration": true,
+      "systemPush": true,
+      "notifyOnlyWhenInactive": false,
+      "lockScreenAlerts": true,
+      "messagePreview": true,
+      "loudSoundTone": false,
+      "receiveUserMessages": true,
+      "receiveAdminMessages": true,
+      "onlyMentionsOrReplies": false
+    }
+  },
+  "serverBannedUsersStore": {},
+  "serverModerationLogsStore": [],
+  "serverUserStrikesStore": {},
+  "serverYooKassaTransactionsStore": [
+    {
+      "id": "pay-yoo-1791493939201",
+      "paymentId": "325a1af3-000f-5001-a000-1bd8a5afa68e",
+      "userId": "wowodoley@gmail.com",
+      "username": "Тест",
+      "firstName": "Пользователь",
+      "plan": "pro",
+      "planName": "PRO Премиум",
+      "amount": 290,
+      "currency": "RUB",
+      "status": "pending",
+      "paymentMethodTitle": "ЮKassa (Ожидание оплаты)",
+      "isRecurring": false,
+      "isTrialRollover": false,
+      "autoRenewEnabled": false,
+      "isTest": false,
+      "description": "Оплата подписки DiabaAI PRO Премиум в DiabaAI",
+      "createdAt": "2026-10-08T21:12:19.115Z"
+    }
+  ],
+  "serverAssetLinksStore": [
+    {
+      "relation": [
+        "delegate_permission/common.handle_all_urls"
+      ],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "ai.diaba.app",
+        "sha256_cert_fingerprints": [
+          "FE:32:3D:BE:FD:C4:0D:DA:7B:20:08:69:20:64:55:C4:9F:95:B5:79:B6:4C:5C:FA:9D:B3:22:E4:E6:03:C8:B0"
+        ]
+      }
+    }
+  ],
+  "persistedDailyRemindersStore": {
+    "web-mtn8o816-rx8pt5": {
+      "userId": "web-mtn8o816-rx8pt5",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_6": "2026-10-15",
+        "rem_1": "2026-10-17",
+        "rem_2": "2026-10-17",
+        "rem_3": "2026-10-16",
+        "rem_4": "2026-10-18",
+        "rem_5": "2026-10-18"
+      }
+    },
+    "web-mvv1iw4n-r6058z": {
+      "userId": "web-mvv1iw4n-r6058z",
+      "webUserId": "web-mvv1iw4n-r6058z",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_3": "2026-11-27",
+        "rem_4": "2026-11-27"
+      }
+    },
+    "user-wowodoley@gmail.com": {
+      "userId": "user-wowodoley@gmail.com",
+      "webUserId": "web-mtn8o816-rx8pt5",
+      "userEmail": "wowodoley@gmail.com",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_6": "2026-10-15",
+        "rem_1": "2026-11-27",
+        "rem_2": "2026-11-27",
+        "rem_3": "2026-11-27",
+        "rem_4": "2026-11-27",
+        "rem_5": "2026-10-18"
+      }
+    },
+    "user-uchinserg@gmail.com": {
+      "userId": "user-uchinserg@gmail.com",
+      "webUserId": "web-mtn98uzu-jlpgun",
+      "userEmail": "uchinserg@gmail.com",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_3": "2026-11-27",
+        "rem_4": "2026-11-27"
+      }
+    },
+    "web-mvjwqdae-xjbiv8": {
+      "userId": "web-mvjwqdae-xjbiv8",
+      "webUserId": "web-mvjwqdae-xjbiv8",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_3": "2026-11-27",
+        "rem_4": "2026-11-27"
+      }
+    },
+    "web-mwq7wvf0-lnksk5": {
+      "userId": "web-mwq7wvf0-lnksk5",
+      "webUserId": "web-mwq7wvf0-lnksk5",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_3": "2026-11-27",
+        "rem_4": "2026-11-27"
+      }
+    },
+    "web-mto56z2n-zfcx59": {
+      "userId": "web-mto56z2n-zfcx59",
+      "webUserId": "web-mto56z2n-zfcx59",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {}
+    },
+    "web-mwzyrpjw-j1juub": {
+      "userId": "web-mwzyrpjw-j1juub",
+      "webUserId": "web-mwzyrpjw-j1juub",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_2": "2026-11-28",
+        "rem_3": "2026-11-28",
+        "rem_4": "2026-11-28"
+      }
+    },
+    "web-mwmrsr42-1hfpy1": {
+      "userId": "web-mwmrsr42-1hfpy1",
+      "webUserId": "web-mwmrsr42-1hfpy1",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -420,
+      "lastTriggeredMap": {
+        "rem_5": "2026-11-28"
+      }
+    },
+    "user-www.anna78@gmail.com": {
+      "userId": "user-www.anna78@gmail.com",
+      "webUserId": "web-mwf28pfs-8iopgp",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -300,
+      "lastTriggeredMap": {
+        "rem_6": "2026-11-29",
+        "rem_1": "2026-11-29",
+        "rem_2": "2026-11-29",
+        "rem_3": "2026-11-29",
+        "rem_4": "2026-11-29",
+        "rem_5": "2026-11-29"
+      }
+    },
+    "web-mtni172m-09ufir": {
+      "userId": "web-mtni172m-09ufir",
+      "webUserId": "web-mtni172m-09ufir",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_6": "2026-11-29",
+        "rem_1": "2026-11-29",
+        "rem_2": "2026-11-29",
+        "rem_3": "2026-11-29",
+        "rem_4": "2026-11-29",
+        "rem_5": "2026-11-29"
+      }
+    },
+    "user-evbojko@mail.ru": {
+      "userId": "user-evbojko@mail.ru",
+      "webUserId": "web-mx1p1wfv-ab684o",
+      "userEmail": "evbojko@mail.ru",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -180,
+      "lastTriggeredMap": {
+        "rem_3": "2026-11-29",
+        "rem_4": "2026-11-29",
+        "rem_5": "2026-11-29",
+        "rem_6": "2026-11-29"
+      }
+    },
+    "web-mwuesbkc-u6dr7e": {
+      "userId": "web-mwuesbkc-u6dr7e",
+      "webUserId": "web-mwuesbkc-u6dr7e",
+      "reminders": [
+        {
+          "id": "rem_1",
+          "type": "glucose",
+          "title": "Измерить сахар натощак",
+          "time": "08:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_2",
+          "type": "medication",
+          "title": "Утренний прием лекарств",
+          "time": "08:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_3",
+          "type": "food",
+          "title": "Записать обед",
+          "time": "13:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_4",
+          "type": "activity",
+          "title": "Дневная прогулка (20-30 мин)",
+          "time": "16:00",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_5",
+          "type": "medication",
+          "title": "Вечерний прием лекарств",
+          "time": "19:30",
+          "isEnabled": true
+        },
+        {
+          "id": "rem_6",
+          "type": "glucose",
+          "title": "Сахар перед сном",
+          "time": "22:00",
+          "isEnabled": true
+        }
+      ],
+      "timezoneOffset": -300,
+      "lastTriggeredMap": {
+        "rem_5": "2026-11-29",
+        "rem_6": "2026-11-29"
+      }
+    }
+  },
+  "persistedActiveGlucoseTimersStore": {},
+  "persistedPushSubscriptionsStore": [
+    {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/ciKTY99syvI:APA91bG_AQd0DsDjeslC5rFHlyLT3MAuV1bqaJ06gkeR2Vo5KjwjOuxSSvZciecqxrFspni_dXKx1COWKaNDRdfP4TpfpZ48DcqVHzhR-pFRxH3m57SCZd8bZYmFnz6PTUN47w5VA6Pn",
+      "keys": {
+        "p256dh": "BF1tk6Nkt_TnL9lzJYAzu4GhsUSd7SNu7ndAvZu6xlS4P77GB8stlZzQ3uhRBW5vQv-d7qtMRZyw7fZXXPoDS8E",
+        "auth": "o-S4j1Naqo0p0bG9s3r6iQ"
+      },
+      "userId": "user-uchinserg@gmail.com",
+      "webUserId": "web-mtn98uzu-jlpgun",
+      "userEmail": "uchinserg@gmail.com",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "createdAt": "2026-11-28T13:47:25.192Z",
+      "updatedAt": "2026-11-28T13:47:25.192Z"
+    },
+    {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/c02PkDnnm2Q:APA91bEeAgSNacVWTg9WDgj0S3pdg6OzlwQDJSjLYDBoR8GaN8rYu3fBZLXuxZPY3lyfmbxN_2v7M41gXSb-IQmQ9rluBxwi_VPwjJuNfTyAswKvGL-kLXVwVhlEhuzKMknRFUe1yMub",
+      "keys": {
+        "p256dh": "BNGgK3g3JMizmnZjFKVXPJU9nXNZYjmH64H5Ux_g3gKArqip4LtHBocDLDnbjRHLSZjd4CPyZJOtKpLkm38OLIU",
+        "auth": "QvCu0rZc1vNAUY5sP3I8cA"
+      },
+      "userId": "user-uchinserg@gmail.com",
+      "webUserId": "web-mtn98uzu-jlpgun",
+      "supportUserId": "user-mshbsgvq-3scv",
+      "userEmail": "uchinserg@gmail.com",
+      "userName": "Сергей",
+      "isAdmin": true,
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+      "chatSettings": {
+        "enabled": true,
+        "sound": true,
+        "vibration": true,
+        "systemPush": true,
+        "notifyOnlyWhenInactive": false,
+        "lockScreenAlerts": true,
+        "messagePreview": true,
+        "loudSoundTone": false,
+        "receiveUserMessages": true,
+        "receiveAdminMessages": true,
+        "onlyMentionsOrReplies": false
+      },
+      "createdAt": "2026-11-28T13:47:25.192Z",
+      "updatedAt": "2026-11-29T22:57:59.043Z"
+    },
+    {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/dWB3j21RUMU:APA91bHn_uojfO29PVPyPR2hPopOoJxEZ8J5mqN2oZL2HiPwNN0LOVWSIB0KOzb5lW5w6B7J-mhVjyY9xj71jxZf5VtX0gL9LUxPG241t8gTxZ-oDO1naux_TWfaXlYW-5WBf7w9gVMk",
+      "keys": {
+        "p256dh": "BAFREeY7PdHJrJhCDSDwNXrWu6Olm03qUbMUulqC62069C0iGRLz0agxj_dz8J0wNIDsv4F9O9pJ0qlUXZS1OcI",
+        "auth": "l9VYXBQxcuIpwfEQct_Wcg"
+      },
+      "userId": "web-mwq7wvf0-lnksk5",
+      "webUserId": "web-mwq7wvf0-lnksk5",
+      "supportUserId": "user-mwq7wvk7-w39o",
+      "userName": "Владимир",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "chatSettings": {
+        "enabled": true,
+        "sound": true,
+        "vibration": true,
+        "systemPush": true,
+        "notifyOnlyWhenInactive": false,
+        "lockScreenAlerts": true,
+        "messagePreview": true,
+        "loudSoundTone": false,
+        "receiveUserMessages": true,
+        "receiveAdminMessages": true,
+        "onlyMentionsOrReplies": false
+      },
+      "createdAt": "2026-11-28T15:31:44.226Z",
+      "updatedAt": "2026-11-29T09:00:07.798Z"
+    },
+    {
+      "endpoint": "https://web.push.apple.com/QFK43pC-eDhzlHcDXjM5GXJ_r6g_mgWD-8MbmJUQ8shzcmwF8er1pYwfHMQL3Y4Sok4wRbZ1fqv-7mGJodx-NTcukwWCUqh6pcaqi_CC33-3MPEjNUo5vz_6TzR8NxVrPxehd3qCKiZwpN1ys2TMTzZOlr-zBeEZzodw9JH7OmE",
+      "keys": {
+        "p256dh": "BEDjGmtv07iERC46ntIg5p-dkbpXulHEWURQg3hYpgVR7xD04XcWCkA_auZqQPk9k-MylOsL7iwyyt9Fg8EJuXY",
+        "auth": "PHn8SJOyTkBDgeqouIApbQ"
+      },
+      "userId": "user_xpsm8ji_mue7ujoz",
+      "webUserId": "web-mto56z2n-zfcx59",
+      "supportUserId": "user-mto56z3j-2kpa",
+      "userName": "аааппп",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "chatSettings": {
+        "enabled": true,
+        "sound": true,
+        "vibration": true,
+        "systemPush": true,
+        "notifyOnlyWhenInactive": false,
+        "lockScreenAlerts": true,
+        "messagePreview": true,
+        "loudSoundTone": false,
+        "receiveUserMessages": true,
+        "receiveAdminMessages": true,
+        "onlyMentionsOrReplies": false
+      },
+      "createdAt": "2026-11-28T16:00:21.678Z",
+      "updatedAt": "2026-11-29T19:04:19.163Z"
+    },
+    {
+      "endpoint": "https://web.push.apple.com/QPhRGWeV8ItZGLulvu8iu3_W5JWqQzeSlvMW2avAFarPUaW_2k7wnCY1oDtE-xv802f8u_L0YyOF-Hmoq7uyUgfHm7f40GuSRjN3uhueSHWTKHCZwoA6ONhdG58bToU8PtXqHMzA4d06onm1xTlKanx5PM71NPvUpKU-eOc0mMw",
+      "keys": {
+        "p256dh": "BA2hzxIMq0sd3VNiF8iKnUXnGp-MdWubJIA_JMaQfH8oO8jhI_gKUfMvKyrRMLNqrpI8sQPJbN-F5pLyosSBmGM",
+        "auth": "Hh3rDtmcEivGZWMu50pnGQ"
+      },
+      "userId": "user_hp7t9ni_mue3dm9q",
+      "webUserId": "web-mtni172m-09ufir",
+      "supportUserId": "user-mtni173h-zzcz",
+      "userName": "Валера",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "chatSettings": {
+        "enabled": true,
+        "sound": true,
+        "vibration": true,
+        "systemPush": true,
+        "notifyOnlyWhenInactive": false,
+        "lockScreenAlerts": true,
+        "messagePreview": true,
+        "loudSoundTone": false,
+        "receiveUserMessages": true,
+        "receiveAdminMessages": true,
+        "onlyMentionsOrReplies": false
+      },
+      "createdAt": "2026-11-28T18:13:24.074Z",
+      "updatedAt": "2026-11-29T16:56:18.510Z"
+    }
+  ]
+}

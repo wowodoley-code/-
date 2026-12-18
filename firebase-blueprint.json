@@ -1,0 +1,204 @@
+{
+  "entities": {
+    "Participant": {
+      "title": "Participant",
+      "description": "Registered application participant and subscription record persisted in Cloud Firestore across container restarts.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Canonical user identifier (e.g. web-..., tg-..., or email).",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-@.+]+$"
+        },
+        "syncKey": {
+          "type": "string",
+          "description": "Server synchronization integrity token.",
+          "enum": ["diaba-server-sync-v1"],
+          "maxLength": 64
+        },
+        "username": {
+          "type": "string",
+          "description": "Telegram or web username.",
+          "maxLength": 128
+        },
+        "firstName": {
+          "type": "string",
+          "description": "Participant display name.",
+          "maxLength": 128
+        },
+        "email": {
+          "type": "string",
+          "description": "Participant email address if provided.",
+          "maxLength": 256
+        },
+        "platform": {
+          "type": "string",
+          "description": "Client platform (telegram or web).",
+          "enum": ["telegram", "web"],
+          "maxLength": 32
+        },
+        "plan": {
+          "type": "string",
+          "description": "Active subscription plan.",
+          "maxLength": 64
+        },
+        "status": {
+          "type": "string",
+          "description": "Subscription status.",
+          "maxLength": 64
+        },
+        "isInstalled": {
+          "type": "boolean",
+          "description": "Whether the user installed the app via RuStore TWA, APK, or PWA."
+        },
+        "isStandalone": {
+          "type": "boolean",
+          "description": "Whether the app is running in standalone/TWA display mode."
+        },
+        "installSource": {
+          "type": "string",
+          "description": "Installation source (pwa, apk, twa, web, standalone).",
+          "maxLength": 64
+        },
+        "installedAt": {
+          "type": "string",
+          "description": "ISO timestamp of initial app installation.",
+          "maxLength": 64
+        },
+        "firstSeenIso": {
+          "type": "string",
+          "description": "ISO timestamp when the user was first seen.",
+          "maxLength": 64
+        },
+        "lastSeenIso": {
+          "type": "string",
+          "description": "ISO timestamp when the user was last active.",
+          "maxLength": 64
+        },
+        "lastSeenTimestamp": {
+          "type": "number",
+          "description": "Epoch milliseconds when the user was last active."
+        },
+        "activatedAt": {
+          "type": "string",
+          "description": "ISO timestamp when current subscription was activated.",
+          "maxLength": 64
+        },
+        "expiresAt": {
+          "type": "string",
+          "description": "ISO timestamp when current subscription expires.",
+          "maxLength": 64
+        },
+        "paymentMethod": {
+          "type": "string",
+          "description": "Method of subscription activation or payment.",
+          "maxLength": 128
+        },
+        "transactionId": {
+          "type": "string",
+          "description": "Payment or activation transaction identifier.",
+          "maxLength": 128
+        },
+        "hasUsedVipTrial": {
+          "type": "boolean",
+          "description": "Whether the user has used the promotional trial."
+        },
+        "adminNote": {
+          "type": "string",
+          "description": "Administrator note for this participant.",
+          "maxLength": 1000
+        },
+        "isBlocked": {
+          "type": "boolean",
+          "description": "Whether the participant is blocked by an administrator."
+        },
+        "deviceInfo": {
+          "type": "string",
+          "description": "User agent or device summary.",
+          "maxLength": 512
+        },
+        "actionsCount": {
+          "type": "number",
+          "description": "Total recorded actions count."
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO timestamp of last record update.",
+          "maxLength": 64
+        }
+      },
+      "required": ["userId", "syncKey", "platform", "firstSeenIso", "lastSeenIso"]
+    },
+    "ServerState": {
+      "title": "ServerState",
+      "description": "Serialized persistent backup of server stores (subscriptions, registered users, promo codes, settings) to survive container restarts.",
+      "type": "object",
+      "properties": {
+        "stateId": {
+          "type": "string",
+          "description": "Identifier of the server state document.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "syncKey": {
+          "type": "string",
+          "description": "Server synchronization integrity token.",
+          "enum": ["diaba-server-sync-v1"],
+          "maxLength": 64
+        },
+        "payloadJson": {
+          "type": "string",
+          "description": "Serialized JSON state chunk.",
+          "maxLength": 900000
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO timestamp of last state sync.",
+          "maxLength": 64
+        },
+        "totalParticipants": {
+          "type": "number",
+          "description": "Total number of unique participants stored."
+        }
+      },
+      "required": ["stateId", "syncKey", "payloadJson", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Administrator registry record.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the administrator.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "description": "Verified administrator email.",
+          "maxLength": 256
+        }
+      },
+      "required": ["uid", "email"]
+    }
+  },
+  "firestore": {
+    "/participants/{participantId}": {
+      "schema": { "$ref": "#/entities/Participant" },
+      "description": "Persistent registry of all app participants and subscribers across RuStore TWA, PWA, Web, and Telegram."
+    },
+    "/server_state/{stateId}": {
+      "schema": { "$ref": "#/entities/ServerState" },
+      "description": "Persistent server state snapshots for instant hydration on Cloud Run container startup."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Trusted administrator lookup collection."
+    }
+  }
+}

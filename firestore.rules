@@ -1,0 +1,170 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Pillar 1: Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Global Hardened Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidDocId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-@.+]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedAdminEmail() {
+      return isSignedIn() &&
+        request.auth.token.email_verified == true &&
+        (request.auth.token.email == 'wowodoley@gmail.com' ||
+         request.auth.token.email == 'uchinserg@gmail.com');
+    }
+
+    function isAdmin() {
+      return isVerifiedAdminEmail() ||
+        (isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    // Validation Blueprint: Participant
+    function isValidParticipant(data) {
+      return data.keys().hasAll(['userId', 'syncKey', 'platform', 'firstSeenIso', 'lastSeenIso']) &&
+        data.keys().hasOnly([
+          'userId', 'syncKey', 'username', 'firstName', 'email', 'platform',
+          'plan', 'status', 'isInstalled', 'isStandalone', 'installSource',
+          'installedAt', 'firstSeenIso', 'lastSeenIso', 'lastSeenTimestamp',
+          'activatedAt', 'expiresAt', 'paymentMethod', 'transactionId',
+          'hasUsedVipTrial', 'adminNote', 'isBlocked', 'deviceInfo',
+          'actionsCount', 'updatedAt', 'editedByAdminAt', 'editedByAdminEmail'
+        ]) &&
+        data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 && data.userId.matches('^[a-zA-Z0-9_\\-@.+]+$') &&
+        data.syncKey is string && data.syncKey.size() == 20 && data.syncKey == 'diaba-server-sync-v1' &&
+        data.platform is string && data.platform.size() <= 32 && (data.platform == 'telegram' || data.platform == 'web') &&
+        data.firstSeenIso is string && data.firstSeenIso.size() >= 1 && data.firstSeenIso.size() <= 64 &&
+        data.lastSeenIso is string && data.lastSeenIso.size() >= 1 && data.lastSeenIso.size() <= 64 &&
+        (!('username' in data) || (data.username is string && data.username.size() <= 128)) &&
+        (!('firstName' in data) || (data.firstName is string && data.firstName.size() <= 128)) &&
+        (!('email' in data) || (data.email is string && data.email.size() <= 256)) &&
+        (!('plan' in data) || (data.plan is string && data.plan.size() <= 64)) &&
+        (!('status' in data) || (data.status is string && data.status.size() <= 64)) &&
+        (!('isInstalled' in data) || (data.isInstalled is bool)) &&
+        (!('isStandalone' in data) || (data.isStandalone is bool)) &&
+        (!('installSource' in data) || (data.installSource is string && data.installSource.size() <= 64)) &&
+        (!('installedAt' in data) || (data.installedAt is string && data.installedAt.size() <= 64)) &&
+        (!('lastSeenTimestamp' in data) || (data.lastSeenTimestamp is number && data.lastSeenTimestamp >= 0)) &&
+        (!('activatedAt' in data) || (data.activatedAt is string && data.activatedAt.size() <= 64)) &&
+        (!('expiresAt' in data) || (data.expiresAt is string && data.expiresAt.size() <= 64)) &&
+        (!('paymentMethod' in data) || (data.paymentMethod is string && data.paymentMethod.size() <= 128)) &&
+        (!('transactionId' in data) || (data.transactionId is string && data.transactionId.size() <= 128)) &&
+        (!('hasUsedVipTrial' in data) || (data.hasUsedVipTrial is bool)) &&
+        (!('adminNote' in data) || (data.adminNote is string && data.adminNote.size() <= 1000)) &&
+        (!('isBlocked' in data) || (data.isBlocked is bool)) &&
+        (!('deviceInfo' in data) || (data.deviceInfo is string && data.deviceInfo.size() <= 512)) &&
+        (!('actionsCount' in data) || (data.actionsCount is number && data.actionsCount >= 0)) &&
+        (!('updatedAt' in data) || (data.updatedAt is string && data.updatedAt.size() <= 64)) &&
+        (!('editedByAdminAt' in data) || (data.editedByAdminAt is string && data.editedByAdminAt.size() <= 64)) &&
+        (!('editedByAdminEmail' in data) || (data.editedByAdminEmail is string && data.editedByAdminEmail.size() <= 256));
+    }
+
+    // Validation Blueprint: ServerState
+    function isValidServerState(data, stateId) {
+      return data.keys().hasAll(['stateId', 'syncKey', 'payloadJson', 'updatedAt']) &&
+        data.keys().hasOnly(['stateId', 'syncKey', 'payloadJson', 'updatedAt', 'totalParticipants']) &&
+        data.stateId is string && data.stateId.size() >= 1 && data.stateId.size() <= 128 && data.stateId == stateId &&
+        data.syncKey is string && data.syncKey.size() == 20 && data.syncKey == 'diaba-server-sync-v1' &&
+        data.payloadJson is string && data.payloadJson.size() >= 2 && data.payloadJson.size() <= 900000 &&
+        data.updatedAt is string && data.updatedAt.size() >= 1 && data.updatedAt.size() <= 64 &&
+        (!('totalParticipants' in data) || (data.totalParticipants is number && data.totalParticipants >= 0));
+    }
+
+    // Validation Blueprint: AdminUser
+    function isValidAdminUser(data, adminId) {
+      return data.keys().hasAll(['uid', 'email']) &&
+        data.keys().hasOnly(['uid', 'email']) &&
+        data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 && data.uid == adminId &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 256;
+    }
+
+    // Connection test path required on initial boot
+    match /test/{testId} {
+      allow get: if isValidId(testId);
+    }
+
+    // Participant Registry Collection
+    match /participants/{participantId} {
+      allow get: if isValidDocId(participantId) && (
+        resource == null ||
+        existing().syncKey == 'diaba-server-sync-v1' ||
+        isAdmin()
+      );
+      allow list: if existing().syncKey == 'diaba-server-sync-v1' || isAdmin();
+      allow create: if isValidDocId(participantId) &&
+        isValidParticipant(incoming()) &&
+        incoming().userId == participantId;
+      allow update: if isValidDocId(participantId) &&
+        isValidParticipant(incoming()) &&
+        incoming().userId == existing().userId && (
+          isAdmin() ||
+          (existing().syncKey == 'diaba-server-sync-v1' &&
+           incoming().diff(existing()).affectedKeys().hasOnly([
+             'username', 'firstName', 'email', 'platform', 'plan', 'status',
+             'isInstalled', 'isStandalone', 'installSource', 'installedAt',
+             'firstSeenIso', 'lastSeenIso', 'lastSeenTimestamp', 'activatedAt',
+             'expiresAt', 'paymentMethod', 'transactionId', 'hasUsedVipTrial',
+             'adminNote', 'isBlocked', 'deviceInfo', 'actionsCount',
+             'updatedAt', 'editedByAdminAt', 'editedByAdminEmail'
+           ]))
+        );
+      allow delete: if isValidDocId(participantId) && (
+        isAdmin() ||
+        existing().syncKey == 'diaba-server-sync-v1'
+      );
+    }
+
+    // Server State Snapshot Collection
+    match /server_state/{stateId} {
+      allow get: if isValidId(stateId) && (
+        resource == null ||
+        existing().syncKey == 'diaba-server-sync-v1' ||
+        isAdmin()
+      );
+      allow list: if existing().syncKey == 'diaba-server-sync-v1' || isAdmin();
+      allow create: if isValidId(stateId) && isValidServerState(incoming(), stateId);
+      allow update: if isValidId(stateId) &&
+        isValidServerState(incoming(), stateId) &&
+        incoming().stateId == existing().stateId && (
+          isAdmin() ||
+          (existing().syncKey == 'diaba-server-sync-v1' &&
+           incoming().diff(existing()).affectedKeys().hasOnly([
+             'payloadJson', 'updatedAt', 'totalParticipants'
+           ]))
+        );
+      allow delete: if isValidId(stateId) && isAdmin();
+    }
+
+    // Trusted Administrators Collection
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(adminId) && isAdmin() && isValidAdminUser(incoming(), adminId);
+      allow update: if isValidId(adminId) && isAdmin() && isValidAdminUser(incoming(), adminId) &&
+        incoming().uid == existing().uid &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['email']);
+      allow delete: if isValidId(adminId) && isAdmin();
+    }
+  }
+}

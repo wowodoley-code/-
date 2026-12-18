@@ -1,0 +1,15 @@
+[
+  {
+    "endpoint": "https://fcm.googleapis.com/fcm/send/ciKTY99syvI:APA91bG_AQd0DsDjeslC5rFHlyLT3MAuV1bqaJ06gkeR2Vo5KjwjOuxSSvZciecqxrFspni_dXKx1COWKaNDRdfP4TpfpZ48DcqVHzhR-pFRxH3m57SCZd8bZYmFnz6PTUN47w5VA6Pn",
+    "keys": {
+      "p256dh": "BF1tk6Nkt_TnL9lzJYAzu4GhsUSd7SNu7ndAvZu6xlS4P77GB8stlZzQ3uhRBW5vQv-d7qtMRZyw7fZXXPoDS8E",
+      "auth": "o-S4j1Naqo0p0bG9s3r6iQ"
+    },
+    "userId": "user-uchinserg@gmail.com",
+    "webUserId": "web-mtn98uzu-jlpgun",
+    "userEmail": "uchinserg@gmail.com",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36",
+    "createdAt": "2026-11-28T13:47:25.192Z",
+    "updatedAt": "2026-11-28T13:47:25.192Z"
+  }
+]

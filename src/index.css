@@ -1,0 +1,1194 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* DiabaAI Global Theme Base */
+html {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark,
+html.dark body {
+  color-scheme: dark;
+  background-color: #091117;
+  color: #f8fafc;
+}
+
+/* ==========================================================
+   SAFE AREA & ANDROID / IPHONE NOTCH & STATUS BAR PROTECTION
+   ========================================================== */
+:root {
+  --safe-area-top: env(safe-area-inset-top, 0px);
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-left: env(safe-area-inset-left, 0px);
+  --safe-area-right: env(safe-area-inset-right, 0px);
+  --tg-safe-area-inset-top: 0px;
+}
+
+.safe-top-header {
+  padding-top: max(8px, calc(env(safe-area-inset-top, 0px) + 4px), calc(var(--tg-safe-area-inset-top, 0px) + 4px));
+}
+
+/* Android devices - remove top offset completely */
+html.android-device .safe-top-header,
+html.android-device.standalone-mode .safe-top-header,
+html.android-device.telegram-webapp .safe-top-header,
+html.android-device.pwa-mode .safe-top-header {
+  padding-top: 0px !important;
+}
+
+/* iOS devices with notch / dynamic island */
+html.ios-device .safe-top-header,
+html.ios-standalone .safe-top-header {
+  padding-top: max(40px, calc(env(safe-area-inset-top, 0px) + 4px), calc(var(--tg-safe-area-inset-top, 0px) + 4px));
+}
+
+/* ==========================================================
+   DARK MODE TEXT BRIGHTNESS & HIGH CONTRAST IMPROVEMENTS
+   ========================================================== */
+html.dark .text-slate-500,
+html.dark .text-gray-500,
+html.dark .text-zinc-500 {
+  color: #cbd5e1 !important; /* Brighter secondary gray */
+}
+
+html.dark .text-slate-400,
+html.dark .text-gray-400,
+html.dark .text-zinc-400 {
+  color: #e2e8f0 !important; /* Bright crisp subtitle text */
+}
+
+html.dark .text-slate-300,
+html.dark .text-gray-300,
+html.dark .text-zinc-300 {
+  color: #f8fafc !important; /* Crisp vivid light text */
+}
+
+html.dark .text-slate-200,
+html.dark .text-slate-100,
+html.dark .text-gray-200,
+html.dark .text-gray-100 {
+  color: #ffffff !important; /* Pure bright white */
+}
+
+html.dark .text-amber-200\/90,
+html.dark .text-amber-200,
+html.dark .text-amber-300,
+html.dark .text-amber-400 {
+  color: #fde047 !important; /* Vivid bright warm amber */
+}
+
+html.dark .text-teal-200,
+html.dark .text-teal-300,
+html.dark .text-teal-400 {
+  color: #2dd4bf !important; /* Vivid luminous teal */
+}
+
+html.dark .text-emerald-200,
+html.dark .text-emerald-300,
+html.dark .text-emerald-400 {
+  color: #34d399 !important; /* Vivid luminous emerald */
+}
+
+html.dark .text-sky-200,
+html.dark .text-sky-300,
+html.dark .text-sky-400 {
+  color: #38bdf8 !important; /* Vivid luminous sky */
+}
+
+html.dark .text-indigo-200,
+html.dark .text-indigo-300,
+html.dark .text-indigo-400 {
+  color: #a5b4fc !important; /* Vivid luminous indigo */
+}
+
+html.dark .text-rose-200,
+html.dark .text-rose-300,
+html.dark .text-rose-400 {
+  color: #fb7185 !important; /* Vivid luminous rose */
+}
+
+html.light {
+  color-scheme: light;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* ==========================================================
+   COMPLETE LIGHT MODE OVERRIDES (.light / .light-mode-theme)
+   ========================================================== */
+
+/* 1. Page Root & Main Containers */
+html.light,
+html.light body,
+html.light #root,
+.light-mode-theme {
+  background-color: #eef2f6 !important;
+  color: #0f172a !important;
+}
+
+/* 2. All Dark Custom Hex Background Classes (cards, panels, modals) */
+html.light [class*="bg-[#091117]"],
+html.light [class*="bg-[#0d161d]"],
+html.light [class*="bg-[#111e28]"],
+html.light [class*="bg-[#070e14]"],
+html.light [class*="bg-[#0a1219]"],
+html.light [class*="bg-[#080f14]"],
+html.light [class*="bg-[#0a151d]"],
+html.light [class*="bg-[#0c141c]"],
+html.light [class*="bg-[#081219]"],
+html.light [class*="bg-[#0b1620]"],
+html.light [class*="bg-[#0d1720]"],
+html.light [class*="bg-[#121f2b]"],
+html.light [class*="bg-[#131f2b]"],
+html.light [class*="bg-[#0e1720]"],
+html.light [class*="bg-[#162533]"],
+html.light [class*="bg-[#0b141c]"],
+.light-mode-theme [class*="bg-[#091117]"],
+.light-mode-theme [class*="bg-[#0d161d]"],
+.light-mode-theme [class*="bg-[#111e28]"],
+.light-mode-theme [class*="bg-[#070e14]"],
+.light-mode-theme [class*="bg-[#0a1219]"],
+.light-mode-theme [class*="bg-[#080f14]"],
+.light-mode-theme [class*="bg-[#0a151d]"],
+.light-mode-theme [class*="bg-[#0c141c]"],
+.light-mode-theme [class*="bg-[#081219]"],
+.light-mode-theme [class*="bg-[#0b1620]"],
+.light-mode-theme [class*="bg-[#0d1720]"],
+.light-mode-theme [class*="bg-[#121f2b]"],
+.light-mode-theme [class*="bg-[#131f2b]"],
+.light-mode-theme [class*="bg-[#0e1720]"],
+.light-mode-theme [class*="bg-[#162533]"],
+.light-mode-theme [class*="bg-[#0b141c]"] {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* 3. Dark Slate Background Overrides */
+html.light [class*="bg-slate-950"],
+.light-mode-theme [class*="bg-slate-950"] {
+  background-color: #f8fafc !important;
+}
+
+html.light [class*="bg-slate-900"],
+.light-mode-theme [class*="bg-slate-900"] {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light [class*="bg-slate-850"]:not(.peer),
+html.light [class*="bg-slate-800"]:not(.peer),
+html.light [class*="bg-slate-700"]:not(.peer),
+.light-mode-theme [class*="bg-slate-850"]:not(.peer),
+.light-mode-theme [class*="bg-slate-800"]:not(.peer),
+.light-mode-theme [class*="bg-slate-700"]:not(.peer) {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Specific Pill & Badge containers in Light Mode */
+html.light span[class*="bg-slate-800"],
+html.light span[class*="bg-slate-900"],
+html.light span[class*="bg-slate-700"],
+.light-mode-theme span[class*="bg-slate-800"],
+.light-mode-theme span[class*="bg-slate-900"],
+.light-mode-theme span[class*="bg-slate-700"] {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+/* Deep 950 Tints Transformed to High-Contrast Pastels in Light Mode */
+html.light [class*="bg-indigo-950"],
+.light-mode-theme [class*="bg-indigo-950"] {
+  background-color: #e0e7ff !important;
+  border-color: #c7d2fe !important;
+}
+
+html.light [class*="bg-sky-950"],
+.light-mode-theme [class*="bg-sky-950"] {
+  background-color: #e0f2fe !important;
+  border-color: #bae6fd !important;
+}
+
+html.light [class*="bg-rose-950"],
+.light-mode-theme [class*="bg-rose-950"] {
+  background-color: #ffe4e6 !important;
+  border-color: #fecdd3 !important;
+}
+
+html.light [class*="bg-teal-950"],
+.light-mode-theme [class*="bg-teal-950"] {
+  background-color: #ccfbf1 !important;
+  border-color: #99f6e4 !important;
+}
+
+html.light [class*="bg-emerald-950"],
+.light-mode-theme [class*="bg-emerald-950"] {
+  background-color: #d1fae5 !important;
+  border-color: #a7f3d0 !important;
+}
+
+html.light [class*="bg-amber-950"],
+.light-mode-theme [class*="bg-amber-950"] {
+  background-color: #fef3c7 !important;
+  border-color: #fde68a !important;
+}
+
+html.light [class*="bg-purple-950"],
+.light-mode-theme [class*="bg-purple-950"] {
+  background-color: #f3e8ff !important;
+  border-color: #e9d5ff !important;
+}
+
+html.light [class*="bg-blue-950"],
+.light-mode-theme [class*="bg-blue-950"] {
+  background-color: #dbeafe !important;
+  border-color: #bfdbfe !important;
+}
+
+/* Semi-transparent Tint Badges in Light Mode */
+html.light [class*="bg-amber-500/"],
+.light-mode-theme [class*="bg-amber-500/"] {
+  background-color: #fef3c7 !important;
+  border-color: #fde68a !important;
+}
+
+html.light [class*="bg-teal-500/"],
+.light-mode-theme [class*="bg-teal-500/"] {
+  background-color: #ccfbf1 !important;
+  border-color: #99f6e4 !important;
+}
+
+html.light [class*="bg-sky-500/"],
+.light-mode-theme [class*="bg-sky-500/"] {
+  background-color: #e0f2fe !important;
+  border-color: #bae6fd !important;
+}
+
+html.light [class*="bg-indigo-500/"],
+.light-mode-theme [class*="bg-indigo-500/"] {
+  background-color: #e0e7ff !important;
+  border-color: #c7d2fe !important;
+}
+
+html.light [class*="bg-rose-500/"],
+.light-mode-theme [class*="bg-rose-500/"] {
+  background-color: #ffe4e6 !important;
+  border-color: #fecdd3 !important;
+}
+
+html.light [class*="bg-emerald-500/"],
+.light-mode-theme [class*="bg-emerald-500/"] {
+  background-color: #d1fae5 !important;
+  border-color: #a7f3d0 !important;
+}
+
+/* Tinted borders in Light Mode */
+html.light [class*="border-rose-800"],
+html.light [class*="border-rose-700"],
+html.light [class*="border-rose-500"],
+.light-mode-theme [class*="border-rose-800"],
+.light-mode-theme [class*="border-rose-700"],
+.light-mode-theme [class*="border-rose-500"] {
+  border-color: #fecdd3 !important;
+}
+
+html.light [class*="border-emerald-800"],
+html.light [class*="border-emerald-700"],
+html.light [class*="border-emerald-500"],
+.light-mode-theme [class*="border-emerald-800"],
+.light-mode-theme [class*="border-emerald-700"],
+.light-mode-theme [class*="border-emerald-500"] {
+  border-color: #a7f3d0 !important;
+}
+
+html.light [class*="border-amber-800"],
+html.light [class*="border-amber-700"],
+html.light [class*="border-amber-500"],
+.light-mode-theme [class*="border-amber-800"],
+.light-mode-theme [class*="border-amber-700"],
+.light-mode-theme [class*="border-amber-500"] {
+  border-color: #fde68a !important;
+}
+
+html.light [class*="border-teal-800"],
+html.light [class*="border-teal-700"],
+html.light [class*="border-teal-500"],
+.light-mode-theme [class*="border-teal-800"],
+.light-mode-theme [class*="border-teal-700"],
+.light-mode-theme [class*="border-teal-500"] {
+  border-color: #99f6e4 !important;
+}
+
+/* 4. FORM INPUT FIELDS (INPUT, TEXTAREA, SELECT) - COMPLETE LIGHT THEME OVERRIDE */
+html.light input,
+html.light textarea,
+html.light select,
+.light-mode-theme input,
+.light-mode-theme textarea,
+.light-mode-theme select {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1.5px solid #cbd5e1 !important;
+  box-shadow: inset 0 2px 4px 0 rgba(15, 23, 42, 0.05), 0 1px 0 0 #ffffff !important;
+}
+
+/* Specific focus state for inputs in Light Mode */
+html.light input:focus,
+html.light textarea:focus,
+html.light select:focus,
+.light-mode-theme input:focus,
+.light-mode-theme textarea:focus,
+.light-mode-theme select:focus {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #0d9488 !important;
+  outline: none !important;
+  box-shadow: inset 0 1px 2px 0 rgba(13, 148, 136, 0.1), 0 0 0 3px rgba(13, 148, 136, 0.25) !important;
+}
+
+/* Input Placeholders in Light Mode */
+html.light input::placeholder,
+html.light textarea::placeholder,
+.light-mode-theme input::placeholder,
+.light-mode-theme textarea::placeholder {
+  color: #64748b !important;
+  opacity: 1 !important;
+}
+
+/* Dropdown Select options */
+html.light option,
+.light-mode-theme option {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* 5. Inset Field Boxes & Interactive Buttons with slate backgrounds */
+html.light button[class*="bg-slate-900"],
+html.light button[class*="bg-slate-800"],
+html.light button[class*="bg-slate-700"],
+.light-mode-theme button[class*="bg-slate-900"],
+.light-mode-theme button[class*="bg-slate-800"],
+.light-mode-theme button[class*="bg-slate-700"] {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light button[class*="bg-slate-900"] *,
+html.light button[class*="bg-slate-800"] *,
+html.light button[class*="bg-slate-700"] *,
+.light-mode-theme button[class*="bg-slate-900"] *,
+.light-mode-theme button[class*="bg-slate-800"] *,
+.light-mode-theme button[class*="bg-slate-700"] * {
+  color: #0f172a !important;
+}
+
+/* Buttons with vibrant or gradient backgrounds retain their text contrast */
+html.light button[class*="bg-gradient-"] *,
+html.light button[class*="from-"] *,
+html.light button[class*="bg-emerald-"] *,
+html.light button[class*="bg-teal-"] *,
+html.light button[class*="bg-rose-"] *,
+html.light button[class*="bg-indigo-"] *,
+html.light button[class*="bg-blue-"] *,
+html.light button[class*="bg-amber-"] *,
+html.light button[class*="bg-sky-"] *,
+html.light button[class*="bg-purple-"] *,
+html.light button[class*="bg-red-"] *,
+.light-mode-theme button[class*="bg-gradient-"] *,
+.light-mode-theme button[class*="from-"] *,
+.light-mode-theme button[class*="bg-emerald-"] *,
+.light-mode-theme button[class*="bg-teal-"] *,
+.light-mode-theme button[class*="bg-rose-"] *,
+.light-mode-theme button[class*="bg-indigo-"] *,
+.light-mode-theme button[class*="bg-blue-"] *,
+.light-mode-theme button[class*="bg-amber-"] *,
+.light-mode-theme button[class*="bg-sky-"] *,
+.light-mode-theme button[class*="bg-purple-"] *,
+.light-mode-theme button[class*="bg-red-"] * {
+  color: inherit !important;
+}
+
+html.light button[class*="bg-gradient-"] span,
+html.light button[class*="from-"] span,
+html.light button[class*="bg-emerald-"] span,
+html.light button[class*="bg-teal-"] span,
+html.light button[class*="bg-rose-"] span,
+html.light button[class*="bg-indigo-"] span,
+html.light button[class*="bg-blue-"] span,
+html.light button[class*="bg-amber-"] span,
+html.light button[class*="bg-sky-"] span,
+html.light button[class*="bg-purple-"] span,
+html.light button[class*="bg-red-"] span,
+.light-mode-theme button[class*="bg-gradient-"] span,
+.light-mode-theme button[class*="from-"] span,
+.light-mode-theme button[class*="bg-emerald-"] span,
+.light-mode-theme button[class*="bg-teal-"] span,
+.light-mode-theme button[class*="bg-rose-"] span,
+.light-mode-theme button[class*="bg-indigo-"] span,
+.light-mode-theme button[class*="bg-blue-"] span,
+.light-mode-theme button[class*="bg-amber-"] span,
+.light-mode-theme button[class*="bg-sky-"] span,
+.light-mode-theme button[class*="bg-purple-"] span,
+.light-mode-theme button[class*="bg-red-"] span {
+  color: inherit !important;
+}
+
+/* 6. Light Mode Text & High Contrast Readability Across All Components */
+
+/* Neutral Light Text (Slate, Gray, Zinc, Neutral) -> Dark Slate 900 */
+html.light .text-slate-50,
+html.light .text-slate-100,
+html.light .text-slate-200,
+html.light .text-slate-300,
+html.light .text-gray-50,
+html.light .text-gray-100,
+html.light .text-gray-200,
+html.light .text-gray-300,
+html.light .text-zinc-50,
+html.light .text-zinc-100,
+html.light .text-zinc-200,
+html.light .text-zinc-300,
+html.light .text-neutral-50,
+html.light .text-neutral-100,
+html.light .text-neutral-200,
+html.light .text-neutral-300,
+.light-mode-theme .text-slate-50,
+.light-mode-theme .text-slate-100,
+.light-mode-theme .text-slate-200,
+.light-mode-theme .text-slate-300,
+.light-mode-theme .text-gray-50,
+.light-mode-theme .text-gray-100,
+.light-mode-theme .text-gray-200,
+.light-mode-theme .text-gray-300,
+.light-mode-theme .text-zinc-50,
+.light-mode-theme .text-zinc-100,
+.light-mode-theme .text-zinc-200,
+.light-mode-theme .text-zinc-300,
+.light-mode-theme .text-neutral-50,
+.light-mode-theme .text-neutral-100,
+.light-mode-theme .text-neutral-200,
+.light-mode-theme .text-neutral-300 {
+  color: #0f172a !important;
+}
+
+/* Medium Light Text -> Deep Dark Slate (Slate 800) for maximum clarity */
+html.light .text-slate-400,
+html.light .text-gray-400,
+html.light .text-zinc-400,
+html.light .text-neutral-400,
+.light-mode-theme .text-slate-400,
+.light-mode-theme .text-gray-400,
+.light-mode-theme .text-zinc-400,
+.light-mode-theme .text-neutral-400 {
+  color: #1e293b !important;
+}
+
+/* Secondary Muted Text -> Slate 700 */
+html.light .text-slate-500,
+html.light .text-gray-500,
+html.light .text-zinc-500,
+html.light .text-neutral-500,
+.light-mode-theme .text-slate-500,
+.light-mode-theme .text-gray-500,
+.light-mode-theme .text-zinc-500,
+.light-mode-theme .text-neutral-500 {
+  color: #334155 !important;
+}
+
+/* Accent text colors for high readability on white/light background */
+html.light .text-teal-100,
+html.light .text-teal-200,
+html.light .text-teal-300,
+html.light .text-teal-400,
+.light-mode-theme .text-teal-100,
+.light-mode-theme .text-teal-200,
+.light-mode-theme .text-teal-300,
+.light-mode-theme .text-teal-400 {
+  color: #0f766e !important; /* Teal 700 */
+  font-weight: 600;
+}
+
+html.light .text-emerald-100,
+html.light .text-emerald-200,
+html.light .text-emerald-300,
+html.light .text-emerald-400,
+.light-mode-theme .text-emerald-100,
+.light-mode-theme .text-emerald-200,
+.light-mode-theme .text-emerald-300,
+.light-mode-theme .text-emerald-400 {
+  color: #047857 !important; /* Emerald 700 */
+  font-weight: 600;
+}
+
+html.light .text-amber-100,
+html.light .text-amber-200,
+html.light .text-amber-300,
+html.light .text-amber-400,
+.light-mode-theme .text-amber-100,
+.light-mode-theme .text-amber-200,
+.light-mode-theme .text-amber-300,
+.light-mode-theme .text-amber-400 {
+  color: #b45309 !important; /* Amber 700 */
+  font-weight: 600;
+}
+
+html.light .text-indigo-100,
+html.light .text-indigo-200,
+html.light .text-indigo-300,
+html.light .text-indigo-400,
+.light-mode-theme .text-indigo-100,
+.light-mode-theme .text-indigo-200,
+.light-mode-theme .text-indigo-300,
+.light-mode-theme .text-indigo-400 {
+  color: #3730a3 !important; /* Indigo 700 */
+  font-weight: 600;
+}
+
+html.light .text-sky-100,
+html.light .text-sky-200,
+html.light .text-sky-300,
+html.light .text-sky-400,
+.light-mode-theme .text-sky-100,
+.light-mode-theme .text-sky-200,
+.light-mode-theme .text-sky-300,
+.light-mode-theme .text-sky-400 {
+  color: #0369a1 !important; /* Sky 700 */
+  font-weight: 600;
+}
+
+html.light .text-rose-100,
+html.light .text-rose-200,
+html.light .text-rose-300,
+html.light .text-rose-400,
+.light-mode-theme .text-rose-100,
+.light-mode-theme .text-rose-200,
+.light-mode-theme .text-rose-300,
+.light-mode-theme .text-rose-400 {
+  color: #be123c !important; /* Rose 700 */
+  font-weight: 600;
+}
+
+html.light .text-purple-100,
+html.light .text-purple-200,
+html.light .text-purple-300,
+html.light .text-purple-400,
+.light-mode-theme .text-purple-100,
+.light-mode-theme .text-purple-200,
+.light-mode-theme .text-purple-300,
+.light-mode-theme .text-purple-400 {
+  color: #7e22ce !important; /* Purple 700 */
+  font-weight: 600;
+}
+
+html.light .text-blue-100,
+html.light .text-blue-200,
+html.light .text-blue-300,
+html.light .text-blue-400,
+.light-mode-theme .text-blue-100,
+.light-mode-theme .text-blue-200,
+.light-mode-theme .text-blue-300,
+.light-mode-theme .text-blue-400 {
+  color: #1d4ed8 !important; /* Blue 700 */
+  font-weight: 600;
+}
+
+html.light .text-cyan-100,
+html.light .text-cyan-200,
+html.light .text-cyan-300,
+html.light .text-cyan-400,
+.light-mode-theme .text-cyan-100,
+.light-mode-theme .text-cyan-200,
+.light-mode-theme .text-cyan-300,
+.light-mode-theme .text-cyan-400 {
+  color: #0e7490 !important; /* Cyan 700 */
+  font-weight: 600;
+}
+
+html.light .text-orange-100,
+html.light .text-orange-200,
+html.light .text-orange-300,
+html.light .text-orange-400,
+.light-mode-theme .text-orange-100,
+.light-mode-theme .text-orange-200,
+.light-mode-theme .text-orange-300,
+.light-mode-theme .text-orange-400 {
+  color: #c2410c !important; /* Orange 700 */
+  font-weight: 600;
+}
+
+/* General White Text Elements on light backgrounds (exempt button children) */
+html.light p.text-white:not(button *),
+html.light span.text-white:not(button *),
+html.light h1.text-white,
+html.light h2.text-white,
+html.light h3.text-white,
+html.light h4.text-white,
+html.light h5.text-white,
+html.light h6.text-white,
+html.light div.text-white:not(button *),
+html.light label.text-white,
+html.light a.text-white:not(button *),
+html.light li.text-white,
+html.light td.text-white,
+html.light th.text-white,
+html.light strong.text-white:not(button *),
+html.light b.text-white:not(button *),
+.light-mode-theme p.text-white:not(button *),
+.light-mode-theme span.text-white:not(button *),
+.light-mode-theme h1.text-white,
+.light-mode-theme h2.text-white,
+.light-mode-theme h3.text-white,
+.light-mode-theme h4.text-white,
+.light-mode-theme h5.text-white,
+.light-mode-theme h6.text-white,
+.light-mode-theme div.text-white:not(button *),
+.light-mode-theme label.text-white,
+.light-mode-theme a.text-white:not(button *),
+.light-mode-theme li.text-white,
+.light-mode-theme td.text-white,
+.light-mode-theme th.text-white,
+.light-mode-theme strong.text-white:not(button *),
+.light-mode-theme b.text-white:not(button *) {
+  color: #0f172a !important;
+}
+
+/* 7. Borders Override */
+html.light [class*="border-slate-800"],
+html.light [class*="border-slate-700"],
+html.light [class*="border-slate-900"],
+.light-mode-theme [class*="border-slate-800"],
+.light-mode-theme [class*="border-slate-700"],
+.light-mode-theme [class*="border-slate-900"] {
+  border-color: #cbd5e1 !important;
+}
+
+/* 8. Header, Nav, Footer & Modal Overlays */
+html.light header,
+.light-mode-theme header {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-bottom: 2px solid #cbd5e1 !important;
+  box-shadow: 0 3px 8px 0 rgba(15, 23, 42, 0.06), inset 0 -1px 0 0 #f1f5f9 !important;
+}
+
+html.light nav,
+.light-mode-theme nav {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-top: 2px solid #cbd5e1 !important;
+  box-shadow: 0 -4px 14px 0 rgba(15, 23, 42, 0.07), inset 0 1px 0 0 #ffffff !important;
+}
+
+html.light footer,
+.light-mode-theme footer {
+  background-color: #f1f5f9 !important;
+  border-top: 1.5px solid #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+html.light .fixed.inset-0.bg-black\/80,
+html.light .fixed.inset-0.bg-slate-950\/80,
+.light-mode-theme .fixed.inset-0.bg-black\/80,
+.light-mode-theme .fixed.inset-0.bg-slate-950\/80 {
+  background-color: rgba(15, 23, 42, 0.6) !important;
+}
+
+@media (min-width: 640px) {
+  html.light .fixed.inset-0[class*="sm:bg-slate-950/80"],
+  .light-mode-theme .fixed.inset-0[class*="sm:bg-slate-950/80"] {
+    background-color: rgba(15, 23, 42, 0.6) !important;
+  }
+}
+
+/* ==========================================================
+   3D EFFECT FOR BLOCKS & CARDS (ОБЪЁМНЫЕ 3D БЛОКИ)
+   ========================================================== */
+
+/* 1. Primary 3D Blocks & Cards (Dark Mode) */
+html.dark .card-3d {
+  position: relative;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.005) 40%, rgba(0, 0, 0, 0.15) 100%);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.12) inset,
+    0 4px 20px -2px rgba(0, 0, 0, 0.5);
+  border-top-color: rgba(255, 255, 255, 0.12);
+  border-bottom-color: rgba(0, 0, 0, 0.5);
+  border-left-color: rgba(51, 65, 85, 0.5);
+  border-right-color: rgba(51, 65, 85, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* 2. Primary 3D Blocks & Cards (Light Mode) */
+html.light .card-3d,
+.light-mode-theme .card-3d {
+  position: relative;
+  background-color: #ffffff;
+  background-image: linear-gradient(180deg, #ffffff 0%, #ffffff 70%, #f8fafc 100%);
+  box-shadow:
+    0 1px 0 0 #ffffff inset,
+    0 -1px 0 0 rgba(203, 213, 225, 0.5) inset,
+    0 4px 16px -2px rgba(15, 23, 42, 0.08);
+  border-top: 1px solid #ffffff;
+  border-bottom: 2px solid #cbd5e1;
+  border-left: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* 3. Nested Inner 3D Tiles, Metric Cards & Stream Entries (Dark Mode) */
+html.dark .tile-3d {
+  position: relative;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.025) 0%, rgba(0, 0, 0, 0.15) 100%);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.08) inset,
+    0 2px 8px 0 rgba(0, 0, 0, 0.35);
+  border-top-color: rgba(255, 255, 255, 0.08);
+  border-bottom-color: rgba(0, 0, 0, 0.4);
+  border-left-color: rgba(30, 41, 59, 0.6);
+  border-right-color: rgba(30, 41, 59, 0.6);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* 4. Nested Inner 3D Tiles, Metric Cards & Stream Entries (Light Mode) */
+html.light .tile-3d,
+.light-mode-theme .tile-3d {
+  position: relative;
+  background-color: #ffffff;
+  background-image: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  box-shadow:
+    0 1px 0 0 #ffffff inset,
+    0 2px 6px 0 rgba(15, 23, 42, 0.05);
+  border-top: 1px solid #ffffff;
+  border-bottom: 1.5px solid #cbd5e1;
+  border-left: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* 5. 3D Hover Effect for interactive items */
+html.dark .tile-3d:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.12) inset,
+    0 4px 12px 0 rgba(0, 0, 0, 0.45);
+}
+
+html.light .tile-3d:hover,
+.light-mode-theme .tile-3d:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 1px 0 0 #ffffff inset,
+    0 4px 10px 0 rgba(15, 23, 42, 0.08);
+  border-bottom: 2px solid #94a3b8;
+}
+
+/* 6. 3D Buttons & Tactile Click Physics */
+.btn-3d {
+  position: relative;
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.3) inset,
+    0 -1.5px 0 0 rgba(0, 0, 0, 0.2) inset,
+    0 2px 8px -1px rgba(15, 23, 42, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-3d:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.15) inset,
+    0 1px 3px 0 rgba(15, 23, 42, 0.2);
+}
+
+/* Specific Light Theme Secondary Action Buttons 3D */
+html.light button[class*="bg-slate-900"],
+html.light button[class*="bg-slate-800"],
+html.light button[class*="bg-slate-700"],
+.light-mode-theme button[class*="bg-slate-900"],
+.light-mode-theme button[class*="bg-slate-800"],
+.light-mode-theme button[class*="bg-slate-700"] {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+  border-bottom: 2.5px solid #94a3b8 !important;
+  box-shadow: 0 1px 0 0 #ffffff inset, 0 2px 4px rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light button[class*="bg-slate-900"]:hover,
+html.light button[class*="bg-slate-800"]:hover,
+html.light button[class*="bg-slate-700"]:hover,
+.light-mode-theme button[class*="bg-slate-900"]:hover,
+.light-mode-theme button[class*="bg-slate-800"]:hover,
+.light-mode-theme button[class*="bg-slate-700"]:hover {
+  background-color: #e2e8f0 !important;
+  border-bottom: 2.5px solid #64748b !important;
+  box-shadow: 0 1px 0 0 #ffffff inset, 0 4px 8px rgba(15, 23, 42, 0.1) !important;
+}
+
+html.light button[class*="bg-slate-900"]:active,
+html.light button[class*="bg-slate-800"]:active,
+html.light button[class*="bg-slate-700"]:active,
+.light-mode-theme button[class*="bg-slate-900"]:active,
+.light-mode-theme button[class*="bg-slate-800"]:active,
+.light-mode-theme button[class*="bg-slate-700"]:active {
+  transform: translateY(2px) !important;
+  border-bottom: 1px solid #94a3b8 !important;
+  box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.1) !important;
+}
+
+/* 7. 3D Floating Modals (Desktop only so full-screen mobile sheets keep clean flat GPU rasterization) */
+@media (min-width: 640px) {
+  .fixed.inset-0 + div [class*="rounded-3xl"],
+  .fixed [class*="rounded-3xl"][class*="bg-"] {
+    box-shadow:
+      0 1px 0 0 rgba(255, 255, 255, 0.3) inset,
+      0 -1px 0 0 rgba(0, 0, 0, 0.7) inset,
+      0 15px 35px -5px rgba(0, 0, 0, 0.7),
+      0 35px 70px -15px rgba(0, 0, 0, 0.85) !important;
+  }
+
+  html.light .fixed.inset-0 + div [class*="rounded-3xl"],
+  html.light .fixed [class*="rounded-3xl"][class*="bg-"],
+  .light-mode-theme .fixed.inset-0 + div [class*="rounded-3xl"],
+  .light-mode-theme .fixed [class*="rounded-3xl"][class*="bg-"] {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-bottom: 3.5px solid #94a3b8 !important;
+    box-shadow:
+      0 1.5px 0 0 #ffffff inset,
+      0 10px 30px -5px rgba(15, 23, 42, 0.18),
+      0 30px 65px -12px rgba(15, 23, 42, 0.22) !important;
+  }
+}
+
+/* 8. Mobile Floating Action Button (FAB) Absolute Viewport Fix */
+#mobile-fab-add-entry {
+  position: fixed !important;
+  bottom: max(20px, calc(env(safe-area-inset-bottom, 0px) + 16px)) !important;
+  left: 0 !important;
+  right: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  width: 3.5rem !important;
+  height: 3.5rem !important;
+  z-index: 9999 !important;
+  transform: none;
+}
+
+#mobile-fab-add-entry:hover {
+  transform: scale(1.08) !important;
+}
+
+#mobile-fab-add-entry:active {
+  transform: scale(0.88) rotate(45deg) !important;
+}
+
+/* 9. Sheet Modal Unfold Animation (opacity-only on mobile, no sticky transform fill-mode) */
+@keyframes sheetOpacityFade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes sheetAxisUnfold {
+  0% {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-sheet-axis-unfold,
+.animate-fly-up-from-button {
+  animation: sheetOpacityFade 0.16s ease-out;
+}
+
+@media (min-width: 640px) {
+  .animate-sheet-axis-unfold,
+  .animate-fly-up-from-button {
+    animation: sheetAxisUnfold 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-axis-unfold,
+  .animate-fly-up-from-button {
+    animation: none;
+  }
+}
+
+/* 10. Flying Record Animation strictly to Header 'Дневник' Tab */
+@keyframes flyToDiaryTab {
+  0% {
+    opacity: 0;
+    transform: translate3d(var(--start-x, 0px), var(--start-y, 0px), 0) scale(0.3) rotate(-10deg);
+    filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.8));
+  }
+  15% {
+    opacity: 1;
+    transform: translate3d(var(--start-x, 0px), var(--start-y, 0px), 0) scale(1.1) rotate(0deg);
+    filter: drop-shadow(0 10px 25px rgba(20, 184, 166, 0.9));
+  }
+  50% {
+    opacity: 1;
+    /* Smooth arc trajectory towards the top header */
+    transform: translate3d(
+      calc(var(--start-x, 0px) * 0.45 + var(--target-x, 0px) * 0.55),
+      calc(var(--start-y, 0px) * 0.35 + var(--target-y, 0px) * 0.65 - 100px),
+      0
+    ) scale(0.85) rotate(-6deg);
+    filter: drop-shadow(0 16px 32px rgba(45, 212, 191, 1));
+  }
+  85% {
+    opacity: 0.9;
+    transform: translate3d(
+      calc(var(--start-x, 0px) * 0.08 + var(--target-x, 0px) * 0.92),
+      calc(var(--start-y, 0px) * 0.08 + var(--target-y, 0px) * 0.92),
+      0
+    ) scale(0.4) rotate(8deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--target-x, 0px), var(--target-y, 0px), 0) scale(0.12) rotate(15deg);
+    filter: drop-shadow(0 0 20px rgba(52, 211, 153, 1));
+  }
+}
+
+.animate-fly-to-diary {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  pointer-events: none;
+  animation: flyToDiaryTab 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes diaryTabPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.9);
+  }
+  30% {
+    transform: scale(1.25);
+    box-shadow: 0 0 0 16px rgba(20, 184, 166, 0);
+  }
+  65% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0);
+  }
+}
+
+.animate-diary-tab-hit {
+  animation: diaryTabPulse 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+/* Side Drawer 3-Dots Sliding Panel Animation */
+@keyframes slideInRight {
+  from {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0.7;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.animate-slideInRight {
+  animation: slideInRight 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* Mobile FAB Add Button outward pulse ring (2-3mm / 8-10px) */
+@keyframes fabAddPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.75), 0 20px 25px -5px rgba(20, 184, 166, 0.4);
+  }
+  60% {
+    box-shadow: 0 0 0 9px rgba(20, 184, 166, 0), 0 20px 25px -5px rgba(20, 184, 166, 0.25);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0), 0 20px 25px -5px rgba(20, 184, 166, 0.35);
+  }
+}
+
+.animate-fab-pulse {
+  animation: fabAddPulse 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* ==========================================================
+   USER READABILITY & PINCH-TO-ZOOM ADAPTATION
+   ========================================================== */
+:root {
+  --app-user-zoom: 1;
+}
+
+html,
+body {
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+/* Ensure smooth zoom scaling and unrestricted scrolling when UI zoom is active */
+html.app-custom-zoomed,
+html.app-custom-zoomed body {
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+html.app-custom-zoomed #main-app-content {
+  zoom: var(--app-user-zoom, 1);
+}
+
+/* Fallback for browsers (e.g. Firefox) where CSS zoom is not supported */
+@supports not (zoom: 1) {
+  html.app-custom-zoomed #main-app-content {
+    transform: scale(var(--app-user-zoom, 1));
+    transform-origin: top left;
+  }
+}
+
+/* When natively pinch-zoomed on mobile, release overscroll-contain and single-axis touch-pan locks
+   so the user can freely pan in every direction to read any part of the screen */
+html.native-pinch-zoomed,
+html.native-pinch-zoomed body,
+html.native-pinch-zoomed nav,
+html.native-pinch-zoomed [class*="overscroll-"],
+html.native-pinch-zoomed [class*="touch-pan-"] {
+  overscroll-behavior: auto !important;
+  touch-action: pan-x pan-y pinch-zoom !important;
+}
+
+/* Ensure zoomed modals and enlarged image viewers allow seamless panning and touch navigation */
+.touch-pan-x.touch-pan-y {
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+/* Hardware accelerated smooth drag for zoomed lightboxes & dialogs */
+[data-draggable-zoom="true"] {
+  will-change: transform;
+  touch-action: none;
+}
+
+/* Onboarding Pinch-to-Zoom (spreading two fingers) visual animation */
+@keyframes pinchFingerOutTopRight {
+  0%, 15% {
+    transform: translate(-11px, 11px) scale(0.95);
+    opacity: 0.92;
+  }
+  55%, 75% {
+    transform: translate(11px, -11px) scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-11px, 11px) scale(0.95);
+    opacity: 0.92;
+  }
+}
+
+@keyframes pinchFingerOutBottomLeft {
+  0%, 15% {
+    transform: translate(11px, -11px) scale(0.95);
+    opacity: 0.92;
+  }
+  55%, 75% {
+    transform: translate(-11px, 11px) scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(11px, -11px) scale(0.95);
+    opacity: 0.92;
+  }
+}
+
+@keyframes pinchTextZoomPreview {
+  0%, 15% {
+    transform: scale(0.86);
+    opacity: 0.72;
+  }
+  55%, 75% {
+    transform: scale(1.24);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.86);
+    opacity: 0.72;
+  }
+}
+
+@keyframes pinchRipplePulse {
+  0%, 15% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  55%, 75% {
+    opacity: 0.85;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+}
+
+.animate-pinch-top-right {
+  animation: pinchFingerOutTopRight 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-pinch-bottom-left {
+  animation: pinchFingerOutBottomLeft 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-pinch-text-preview {
+  animation: pinchTextZoomPreview 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-pinch-ripple {
+  animation: pinchRipplePulse 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pinch-top-right,
+  .animate-pinch-bottom-left,
+  .animate-pinch-text-preview,
+  .animate-pinch-ripple {
+    animation: none;
+  }
+}
+
+/* ==========================================================
+   MOBILE ELEVATED PRODUCT INPUT DOCK (ABOVE SOFT KEYBOARD)
+   ========================================================== */
+.mobile-food-input-dock {
+  top: var(--food-dock-top, 0px);
+  max-height: var(--food-dock-max-h, 54dvh);
+  padding-top: max(6px, env(safe-area-inset-top, 0px), var(--tg-safe-area-inset-top, 0px));
+}
+
+html.android-device .mobile-food-input-dock,
+html.android-device.standalone-mode .mobile-food-input-dock,
+html.android-device.telegram-webapp .mobile-food-input-dock,
+html.android-device.pwa-mode .mobile-food-input-dock {
+  padding-top: 6px !important;
+}
+
+html.ios-standalone .mobile-food-input-dock {
+  padding-top: max(8px, env(safe-area-inset-top, 0px), var(--tg-safe-area-inset-top, 0px));
+}
